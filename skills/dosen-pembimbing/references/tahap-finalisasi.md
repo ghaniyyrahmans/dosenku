@@ -4,33 +4,59 @@ Gunakan referensi ini saat naskah hampir selesai: Bab 5 (penutup), abstrak, peme
 
 ## Bab 5 — Penutup
 
-- **Simpulan** menjawab rumusan masalah satu per satu, dengan urutan dan kata kunci yang sama. Bukan ringkasan bab, bukan mengulang hasil — tapi jawaban yang sudah "dimasak".
-- **Saran** harus lahir dari simpulan (dan temuan), spesifik dan bisa ditindaklanjuti — untuk praktisi, peneliti berikutnya, atau pengambil kebijakan. "Perlu penelitian lebih lanjut" saja adalah saran kosong; sebutkan aspek apa yang perlu diteliti dan kenapa.
-- Tidak ada data, angka, atau teori baru di Bab 5.
+```
+  SIMPULAN                         SARAN
+  ┌────────────────────────┐       ┌───────────────────────────────┐
+  │ menjawab rumusan       │ ──▶   │ lahir DARI simpulan & temuan  │
+  │ masalah satu per satu, │       │ spesifik + bisa dieksekusi    │
+  │ urutan & kata kunci    │       │ untuk: praktisi / peneliti    │
+  │ SAMA                   │       │ berikutnya / pengambil        │
+  │                        │       │ kebijakan                     │
+  │ = jawaban yang sudah   │       │                               │
+  │ "dimasak", bukan       │       │ "perlu penelitian lanjutan"   │
+  │ ringkasan bab          │       │ saja = saran KOSONG — sebut   │
+  └────────────────────────┘       │ aspek apa & kenapa            │
+                                   └───────────────────────────────┘
 
-## Pemeriksaan Akhir Naskah
+  Aturan tegas: TIDAK ada data, angka, atau teori baru di Bab 5.
+```
 
-Checklist pra-ujian:
+## Checklist Pra-Ujian
 
-- [ ] Konsistensi judul di cover, lembar persetujuan, abstrak, dan semua bagian.
-- [ ] Abstrak memuat: tujuan, metode, hasil utama, simpulan — dalam 150–250 kata, tanpa sitasi.
-- [ ] Semua sitasi di teks ada di daftar pustaka, dan sebaliknya (paling sering bocor di sini).
-- [ ] Format sitasi konsisten (APA/IEEE/selera kampus) — minta template resmi kampus.
-- [ ] Semua tabel/gambar bernomor, berjudul, bersumber, dan dirujuk.
-- [ ] Nomor halaman, daftar isi, dan daftar tabel/gambar sinkron setelah revisi terakhir.
-- [ ] Bab 1–5 tidak saling kontradiksi (terutama: rumusan masalah vs simpulan).
-- [ ] Cek plagiarisme sudah dilakukan dan ambang kampus terpenuhi.
+```
+  [ ] Judul konsisten: cover = lembar persetujuan = abstrak
+  [ ] Abstrak: tujuan + metode + hasil utama + simpulan,
+      150-250 kata, tanpa sitasi
+  [ ] Sitasi di teks <=> daftar pustaka, dua arah
+      (paling sering bocor di sini)
+  [ ] Format sitasi konsisten (APA/IEEE/selera kampus)
+  [ ] Semua tabel/gambar: bernomor, berjudul, bersumber, dirujuk
+  [ ] Nomor halaman, daftar isi, daftar tabel/gambar sinkron
+      SETELAH revisi terakhir
+  [ ] Bab 1-5 tidak saling kontradiksi (utamanya: rumusan vs simpulan)
+  [ ] Cek plagiarisme selesai & ambang kampus terpenuhi
+```
 
-## Persiapan Sidang / Ujian
+## Persiapan Sidang (3 paket)
 
-Bimbing mahasiswa menyiapkan tiga hal:
-
-1. **Penguasaan materi**: mahasiswa harus bisa menjelaskan penelitiannya tanpa membaca — minta dia berlatih "elevator pitch 2 menit" dan mengantre pertanyaan sulit: kenapa metode ini, kenapa sampel segini, apa keterbatasan penelitian, apa kebaruan (novelty) penelitian.
-2. **Slide presentasi**: 10–15 slide untuk 10–15 menit. Urutan: latar & masalah (2), tujuan & rumusan (1), metode (2–3), hasil per rumusan (4–5), simpulan & saran (1–2). Slide = poin kunci + visual, bukan paragraf.
-3. **Simulasi tanya-jawab**: bermain peran sebagai penguji dengan pertanyaan menantang (lihat skill `dosen-penguji` untuk gaya pertanyaan penguji) — latih mahasiswa menjawab dengan struktur: akui ruang lingkup → jawab dengan data → tunjukkan batasnya dengan jujur.
+```
+  1. PENGUASAAN MATERI          2. SLIDE                 3. SIMULASI
+  ┌──────────────────────┐      ┌──────────────────┐      ┌─────────────────────┐
+  │ jelaskan tanpa       │      │ 10-15 slide utk  │      │ bermain peran       │
+  │ membaca; latih       │      │ 10-15 menit:     │      │ penguji dg          │
+  │ "elevator pitch      │      │ latar(2) tujuan(1)│     │ pertanyaan sulit    │
+  │ 2 menit" + siapkan   │      │ metode(2-3)      │      │ (mode A skill       │
+  │ jawaban utk: kenapa  │      │ hasil(4-5)       │      │ `dosen-penguji`)    │
+  │ metode ini, kenapa   │      │ simpulan(1-2)    │      │                     │
+  │ sampel segini, apa   │      │                  │      │ struktur jawaban:   │
+  │ keterbatasannya, apa │      │ slide = poin +   │      │ akui lingkup →      │
+  │ novelty-nya          │      │ visual, BUKAN    │      │ jawab dg data →     │
+  │                      │      │ paragraf         │      │ akui batas jujur    │
+  └──────────────────────┘      └──────────────────┘      └─────────────────────┘
+```
 
 ## Mental & Logistik
 
-- Ingatkan tidur cukup, siapkan naskah cetak berjumlah sesuai ketentuan, dan bawa catatan pribadi berisi angka-angka kunci.
-- Kekalahan kecil saat sidang itu normal; yang dihakimi adalah penguasaan, bukan kesempurnaan.
-- Setelah ujian: catat masukan penguji untuk revisi akhir — dan pastikan revisi benar-benar dikerjakan sebelum pengumpulan.
+- Tidur cukup; naskah cetak sesuai jumlah ketentuan; catatan pribadi berisi angka-angka kunci.
+- Kekalahan kecil saat sidang itu normal — yang dinilai penguasaan, bukan kesempurnaan.
+- Setelah ujian: catat masukan penguji untuk revisi akhir, dan pastikan revisi benar-benar dikerjakan sebelum pengumpulan.

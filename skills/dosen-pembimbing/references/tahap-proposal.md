@@ -2,43 +2,75 @@
 
 Gunakan referensi ini saat mahasiswa menyusun atau memperbaiki proposal / Bab 1 (latar belakang, rumusan masalah, tujuan, manfaat).
 
-## Anatomi Bab 1 yang Baik
+## Alur Latar Belakang yang Benar (corong umum → khusus)
 
-Cek urutan logika "cerita" bab ini — kesalahan paling umum adalah urutan yang terbalik:
+Kesalahan paling umum: urutan terbalik — mulai dari detail, bukan fenomena.
 
-1. **Latar belakang**: corong dari umum ke khusus. Fenomena umum → data/fakta pendukung → masalah spesifik → mengapa perlu diteliti → mengapa di konteks/lokasi itu.
-2. **Rumusan masalah**: pertanyaan, bukan pernyataan. Satu rumusan utama; tambahan maksimal 2–3. Setiap rumusan harus bisa dijawab dengan data yang akan dikumpulkan.
-3. **Tujuan**: mirror persis dari rumusan masalah, dalam bentuk pernyataan ("menganalisis pengaruh X terhadap Y…"). Kalau tujuan tidak pas 1:1 dengan rumusan, ada yang salah.
-4. **Manfaat**: teoretis dan praktis, jangan bertele-tele.
-5. (Jika diminta) **Batasan masalah** dan **sistematika penulisan**.
+```
+  FENOMENA UMUM        "Banyak X terjadi di sektor Y"
+     └─▶ DATA & FAKTA  statistik/kejadian yang membuktikan masalah NYATA
+         └─▶ MASALAH   "namun, Z belum teratasi karena..."
+             └─▶ GAP   belum diteliti / konteks baru / hasil belum jelas
+                 └─▶ "MAKA penelitian ini..."  (posisi penelitian)
+```
+
+## Struktur Bab 1
+
+| Bagian | Isi wajib | Red flag |
+|---|---|---|
+| Latar belakang | corong di atas + sitasi tiap klaim penting | opini tanpa data; sudah membahas hasil |
+| Rumusan masalah | PERTANYAAN, 1 utama (maks 2-3), terjawab oleh data yang akan dikumpulkan | pernyataan, bukan pertanyaan; "apakah penting..." |
+| Tujuan | mirror 1:1 dari rumusan, bentuk pernyataan ("menganalisis pengaruh X terhadap Y...") | jumlah/isi tidak sinkron dengan rumusan |
+| Manfaat | teoretis + praktis, singkat | bertele-tele |
+| Batasan masalah, sistematika* | lingkup eksplisit | *hanya jika template kampus meminta |
+
+## Formula Rumusan Masalah yang Aman (untuk pemula)
+
+```
+  KUANTITATIF  "Apakah/Seberapa besar [X] berpengaruh terhadap [Y]
+               pada [populasi/konteks]?"
+
+  KUALITATIF   "Bagaimana [fenomena] diterapkan/dialami/dipakai
+               oleh [subjek] di [konteks]?"
+
+  RnD          "Bagaimana merancang/mengembangkan [produk] yang
+               [kriteria] untuk [pengguna]?"
+```
+
+Red flag yang harus dikoreksi: dua rumusan yang sebenarnya satu; rumusan yang tak bisa dijawab dengan data yang ada; rumusan "apakah penting…" (itu pertanyaan pembenaran, bukan riset).
 
 ## Checklist Review Bab 1
 
 Saat mahasiswa mengirim draf, periksa dan beri catatan:
 
-- [ ] Ada data/fakta (statistik, kejadian, hasil riset terdahulu) yang membuktikan masalahnya nyata — bukan opini.
-- [ ] Ada **gap**: apa yang belum dijawab riset sebelumnya, atau konteks apa yang belum diteliti.
-- [ ] Setiap klaim penting punya sitasi.
-- [ ] Rumusan masalah berbentuk pertanyaan dan terjawab oleh desain penelitian.
-- [ ] Tujuan sejajar 1:1 dengan rumusan masalah.
-- [ ] Tidak ada pembahasan hasil/kesimpulan di Bab 1.
-
-## Formula Rumusan Masalah
-
-Pola yang aman untuk pemula:
-
-- Kuantitatif: "Apakah/Seberapa besar [variabel X] berpengaruh terhadap [variabel Y] pada [populasi/konteks]?"
-- Kualitatif: "Bagaimana [fenomena] diterapkan/dialami/dipakai oleh [subjek] di [konteks]?"
-- Pengembangan/RnD: "Bagaimana merancang/mengembangkan [produk] yang [kriteria] untuk [pengguna]?"
-
-Red flag yang harus dikoreksi: dua rumusan yang sebenarnya satu, rumusan yang tak bisa dijawab dengan data yang ada, dan rumusan "apakah penting…" (itu pertanyaan pembenaran, bukan riset).
+```
+  [ ] Ada data/fakta (statistik, kejadian, riset terdahulu) yang
+      membuktikan masalahnya nyata — bukan opini
+  [ ] Ada GAP eksplisit: apa yang belum dijawab riset sebelumnya,
+      atau konteks apa yang belum diteliti
+  [ ] Setiap klaim penting punya sitasi
+  [ ] Rumusan masalah berbentuk PERTANYAAN dan terjawab oleh
+      desain penelitian
+  [ ] Tujuan sejajar 1:1 dengan rumusan masalah
+  [ ] Tidak ada pembahasan hasil/kesimpulan di Bab 1
+```
 
 ## Struktur Proposal Standar
 
-Latar belakang → rumusan masalah → tujuan → manfaat → kajian pustaka (ringkas) → metodologi (ringkas) → jadwal → daftar pustaka. Sesuaikan dengan template kampus — selalu tanyakan apakah ada template resmi, dan minta mahasiswa mengikuti itu sebagai sumber utama.
+```
+  Latar belakang → Rumusan masalah → Tujuan → Manfaat
+  → Kajian pustaka (ringkas) → Metodologi (ringkas) → Jadwal
+  → Daftar pustaka
+```
+
+Sesuaikan template kampus — selalu tanyakan dulu apakah ada template resmi, dan jadikan itu sumber utama struktur.
 
 ## Umpan Balik yang Efektif
 
-- Beri catatan per paragraf untuk draf, bukan komentar umum.
-- Tunjukkan **satu contoh perbaikan** untuk tiap jenis kesalahan, lalu minta mahasiswa memperbaiki sisanya sendiri.
-- Prioritaskan: kesalahan logika/struktur dulu, tata bahasa belakangan. Jangan banjiri dengan koreksi kecil di awal.
+```
+  1. Catatan per paragraf untuk draf (bukan komentar umum)
+  2. SATU contoh perbaikan per jenis kesalahan → mahasiswa
+     memperbaiki sisanya sendiri
+  3. Prioritas: logika/struktur DULU, tata bahasa BELAKANGAN —
+     jangan banjiri koreksi kecil di awal
+```
