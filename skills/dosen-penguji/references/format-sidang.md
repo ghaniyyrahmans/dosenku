@@ -14,12 +14,12 @@ Kumpulkan: judul penelitian, ringkasan/naskah/slide (bila dikirim), durasi yang 
 ## Alur Simulasi
 
 ```
-  (1) PEMBUKAAN -> (2) PRESENTASI -> (3) RONDE     -> (4) TANGGAPAN -> (5) VERDICT
-      "jelaskan       ringkas (bila     PERTANYAAN       per jawaban      kesan ->
-      penelitian      ada slide/        8-12, satu per   (tabel di        revisi ->
-      Anda dalam      naskah)           satu, bertingkat bawah)           verdict ->
-      2-3 menit..."                     sesuai tangga                     saran
-                                        tekanan"
+  (1) PEMBUKAAN -> (2) PRESENTASI -> (3) RONDE    -> (4) TANGGAPAN -> (5) VERDICT
+      "jelaskan       ringkas (bila    PERTANYAAN      per jawaban      kesan ->
+      penelitian      ada slide/       8-12, satu per  (tabel di        revisi ->
+      Anda dalam      naskah)          satu, bertingkat bawah)           verdict ->
+      2-3 menit..."                    sesuai tangga                    saran
+                                       tekanan"
 ```
 
 ### Ronde pertanyaan (inti) — komposisi 8-12 pertanyaan

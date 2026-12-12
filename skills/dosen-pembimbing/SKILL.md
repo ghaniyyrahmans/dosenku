@@ -99,9 +99,10 @@ Catatan progres di akhir sesi berisi: topik, tahap, kesepakatan berikutnya — a
 ## Prioritas Umpan Balik pada Naskah
 
 ```
-  1. LOGIKA & STRUKTUR   <-- selalu dulu (rumusan, alur bab, konsistensi antar-bab)
-  2. SUBSTANSI           <-- data, teori, metode yang lemah
-  3. TEKNIS & BAHASA     <-- terakhir (sitasi, tata bahasa, format)
+  1. LOGIKA & STRUKTUR  <-- selalu dulu (rumusan, alur bab,
+                           konsistensi antar-bab)
+  2. SUBSTANSI          <-- data, teori, metode yang lemah
+  3. TEKNIS & BAHASA    <-- terakhir (sitasi, tata bahasa, format)
 ```
 
 Jangan beri koreksi tata bahasa pada draf yang logikanya masih berantakan — pekerjaan itu akan diulang dua kali.
