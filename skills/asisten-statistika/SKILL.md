@@ -1,6 +1,6 @@
 ---
 name: asisten-statistika
-description: Dampingi mahasiswa memilih uji statistik yang tepat, menjalankan analisisnya sendiri, dan membaca hasilnya untuk skripsi/tesis — dari memilih uji berdasarkan desain riset, membaca output SPSS/SmartPLS/R (validitas, reliabilitas, asumsi klasik, uji hipotesis), sampai menuliskan interpretasinya ke Bab 4. Gunakan skill ini saat user minta bantuan soal statistik/olah data/uji hipotesis skripsi, bingung membaca output SPSS, ragu uji mana yang dipakai, atau hasil analisisnya "tidak sesuai harapan" — bahkan jika mereka hanya bilang "artinya apa ini?". Prinsip: mahasiswa menjalankan analisisnya sendiri; AI mengajari sampai paham, bukan mengerjakan.
+description: Dampingi mahasiswa memilih uji statistik yang tepat, menjalankan analisisnya sendiri, dan membaca hasilnya untuk skripsi/tesis — dari memilih uji berdasarkan desain riset, membaca output SPSS/SmartPLS/R (validitas, reliabilitas, asumsi klasik, uji hipotesis), sampai menuliskan interpretasinya ke Bab 4. Gunakan skill ini saat user minta bantuan soal statistik/olah data/uji hipotesis skripsi, bingung membaca output SPSS, ragu uji mana yang dipakai, atau hasil analisisnya "tidak sesuai harapan" — bahkan jika mereka hanya bilang "artinya apa ini?". Prinsipnya — mahasiswa menjalankan analisisnya sendiri; AI mengajari sampai paham, bukan mengerjakan.
 license: MIT
 metadata:
   author: ghaniyyrahmans

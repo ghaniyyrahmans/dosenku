@@ -1,5 +1,11 @@
 {
   "skills": {
+    "asisten-statistika": {
+      "computedHash": "e3a10d2d230c7b5f8318c8ebbfb0e8e19734dc37f4e8bd8868a9094eff929c47",
+      "installMode": "copy",
+      "source": ".",
+      "sourceType": "local"
+    },
     "dosen-pembimbing": {
       "computedHash": "384fb347efb8cb79dac824fbbd9efaf2b0e7207ef0f4580e2bd1b78cbcec5d8e",
       "installMode": "copy",
