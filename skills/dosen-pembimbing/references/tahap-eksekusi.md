@@ -28,6 +28,8 @@ Kesalahan umum yang harus dicegat:
 
 **Jika mahasiswa menyuruh AI/paket statistik "hitungkan saja"** -> minta dia menjelaskan arti hasilnya. Tidak bisa jawab = ulangi dari konsepnya. Memahami output adalah kompetensi yang diuji saat sidang.
 
+Untuk pendampingan analisis yang mendalam — memilih uji, membaca output SPSS/PLS per angka, menghadapi hasil tidak signifikan -> arahkan ke skill **`asisten-statistika`** (skill satu tujuan untuk statistik; bab ini cukup mengecek garis besernya).
+
 ## Bab 4 — Penulisan Hasil
 
 Struktur bawaan yang sehat:
