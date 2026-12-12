@@ -6,17 +6,17 @@ Gunakan referensi ini saat naskah hampir selesai: Bab 5 (penutup), abstrak, peme
 
 ```
   SIMPULAN                         SARAN
-  ┌────────────────────────┐       ┌───────────────────────────────┐
-  │ menjawab rumusan       │ ──▶   │ lahir DARI simpulan & temuan  │
-  │ masalah satu per satu, │       │ spesifik + bisa dieksekusi    │
-  │ urutan & kata kunci    │       │ untuk: praktisi / peneliti    │
-  │ SAMA                   │       │ berikutnya / pengambil        │
-  │                        │       │ kebijakan                     │
-  │ = jawaban yang sudah   │       │                               │
-  │ "dimasak", bukan       │       │ "perlu penelitian lanjutan"   │
-  │ ringkasan bab          │       │ saja = saran KOSONG — sebut   │
-  └────────────────────────┘       │ aspek apa & kenapa            │
-                                   └───────────────────────────────┘
+  +------------------------+       +-------------------------------+
+  | menjawab rumusan       | -->   | lahir DARI simpulan & temuan  |
+  | masalah satu per satu, |       | spesifik + bisa dieksekusi    |
+  | urutan & kata kunci    |       | untuk: praktisi / peneliti    |
+  | SAMA                   |       | berikutnya / pengambil        |
+  |                        |       | kebijakan                     |
+  | = jawaban yang sudah   |       |                               |
+  | "dimasak", bukan       |       | "perlu penelitian lanjutan"   |
+  | ringkasan bab          |       | saja = saran KOSONG — sebut   |
+  +------------------------+       | aspek apa & kenapa            |
+                                   +-------------------------------+
 
   Aturan tegas: TIDAK ada data, angka, atau teori baru di Bab 5.
 ```
@@ -41,18 +41,18 @@ Gunakan referensi ini saat naskah hampir selesai: Bab 5 (penutup), abstrak, peme
 
 ```
   1. PENGUASAAN MATERI          2. SLIDE                 3. SIMULASI
-  ┌──────────────────────┐      ┌──────────────────┐      ┌─────────────────────┐
-  │ jelaskan tanpa       │      │ 10-15 slide utk  │      │ bermain peran       │
-  │ membaca; latih       │      │ 10-15 menit:     │      │ penguji dg          │
-  │ "elevator pitch      │      │ latar(2) tujuan(1)│     │ pertanyaan sulit    │
-  │ 2 menit" + siapkan   │      │ metode(2-3)      │      │ (mode A skill       │
-  │ jawaban utk: kenapa  │      │ hasil(4-5)       │      │ `dosen-penguji`)    │
-  │ metode ini, kenapa   │      │ simpulan(1-2)    │      │                     │
-  │ sampel segini, apa   │      │                  │      │ struktur jawaban:   │
-  │ keterbatasannya, apa │      │ slide = poin +   │      │ akui lingkup →      │
-  │ novelty-nya          │      │ visual, BUKAN    │      │ jawab dg data →     │
-  │                      │      │ paragraf         │      │ akui batas jujur    │
-  └──────────────────────┘      └──────────────────┘      └─────────────────────┘
+  +----------------------+      +------------------+      +---------------------+
+  | jelaskan tanpa       |      | 10-15 slide utk  |      | bermain peran       |
+  | membaca; latih       |      | 10-15 menit:     |      | penguji dg          |
+  | "elevator pitch      |      | latar(2) tujuan(1)|     | pertanyaan sulit    |
+  | 2 menit" + siapkan   |      | metode(2-3)      |      | (mode A skill       |
+  | jawaban utk: kenapa  |      | hasil(4-5)       |      | `dosen-penguji`)    |
+  | metode ini, kenapa   |      | simpulan(1-2)    |      |                     |
+  | sampel segini, apa   |      |                  |      | struktur jawaban:   |
+  | keterbatasannya, apa |      | slide = poin +   |      | akui lingkup ->      |
+  | novelty-nya          |      | visual, BUKAN    |      | jawab dg data ->     |
+  |                      |      | paragraf         |      | akui batas jujur    |
+  +----------------------+      +------------------+      +---------------------+
 ```
 
 ## Mental & Logistik

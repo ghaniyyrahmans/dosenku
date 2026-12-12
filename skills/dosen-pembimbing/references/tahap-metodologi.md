@@ -7,8 +7,8 @@ Gunakan referensi ini saat membahas tinjauan pustaka, kerangka pemikiran, hipote
 Setiap tautan harus nyambung. Keretakan di satu tautan = masalah metodologi.
 
 ```
-  RUMUSAN MASALAH → JENIS DATA → METODE → INSTRUMEN → ANALISIS
-       │                │           │          │            │
+  RUMUSAN MASALAH -> JENIS DATA -> METODE -> INSTRUMEN -> ANALISIS
+       |                |           |          |            |
    apa yang        apa yang     cara        alat        cara
    ditanya?        dibutuhkan   mengumpul?  ukurnya?    mengolah?
                    untuk
@@ -18,7 +18,7 @@ Setiap tautan harus nyambung. Keretakan di satu tautan = masalah metodologi.
 ## Bab 2 — Tinjauan Pustaka
 
 ```
-  TEORI GRAND ──▶ TEORI MIDDLE ──▶ OPERASIONAL
+  TEORI GRAND --> TEORI MIDDLE --> OPERASIONAL
   (payung utama)   (konsep tiap      (definisi operasional,
                     variabel/          indikator)
                     fenomena)
@@ -72,7 +72,7 @@ Pertanyaan pancingan: "Dari semua teori ini, mana yang kamu pakai untuk membingk
 ## Red Flag Metodologi
 
 ```
-  [X] Rumusan kualitatif tapi dianalisis regresi (metode ≠ rumusan)
+  [X] Rumusan kualitatif tapi dianalisis regresi (metode != rumusan)
   [X] "Kualitatif dengan pendekatan kuantitatif" campur aduk tanpa
       desain mixed-methods yang jelas
   [X] Ukuran sampel arbitrer tanpa perhitungan

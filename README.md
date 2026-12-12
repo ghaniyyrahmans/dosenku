@@ -6,7 +6,7 @@ Koleksi skill AI untuk mendampingi perjalanan akademik mahasiswa — dibuat untu
 
 | Skill | Peran | Gunakan saat |
 |---|---|---|
-| [`dosen-pembimbing`](skills/dosen-pembimbing/) | Dosen pembimbing yang mendampingi bertahap: pemilihan topik → proposal → metodologi → eksekusi → finalisasi | Minta dibimbing skripsi/TA, review Bab 1–5, brainstorming topik, arahan langkah penelitian |
+| [`dosen-pembimbing`](skills/dosen-pembimbing/) | Dosen pembimbing yang mendampingi bertahap: pemilihan topik -> proposal -> metodologi -> eksekusi -> finalisasi | Minta dibimbing skripsi/TA, review Bab 1–5, brainstorming topik, arahan langkah penelitian |
 | [`dosen-penguji`](skills/dosen-penguji/) | Dosen penguji sidang yang menguji dengan pertanyaan bertingkat dan memberi verdict | Simulasi sidang, latihan tanya-jawab ujian, review naskah dari sudut pandang penguji, bank pertanyaan sidang |
 
 Keduanya bisa dipakai berbarengan: `dosen-pembimbing` untuk perjalanan, `dosen-penguji` untuk ujian. Bahkan ada skenario nyambungnya — pembimbing menyarankan latihan sidang, penguji menyimulasikannya.
@@ -58,21 +58,21 @@ Mulai sesi Claude Code baru, lalu panggil dengan `/dosen-pembimbing` atau `/dose
 
 ```
 dosenku/
-└── skills/
-    ├── dosen-pembimbing/
-    │   ├── SKILL.md                     # Peran, prinsip, alur bimbingan
-    │   └── references/
-    │       ├── tahap-topik.md           # Bimbingan pemilihan topik
-    │       ├── tahap-proposal.md        # Proposal & Bab 1
-    │       ├── tahap-metodologi.md      # Tinjauan pustaka & metode
-    │       ├── tahap-eksekusi.md        # Pengumpulan data & Bab 4
-    │       └── tahap-finalisasi.md      # Bab 5, pemeriksaan akhir, persiapan ujian
-    └── dosen-penguji/
-        ├── SKILL.md                     # Peran, mode operasi, gaya bertanya
-        └── references/
-            ├── format-sidang.md         # Prosedur simulasi sidang
-            ├── rubrik-penilaian.md      # Rubrik 7 dimensi + pemetaan verdict
-            └── bank-pertanyaan.md       # Pola pertanyaan penguji per jenis riset
++-- skills/
+    +-- dosen-pembimbing/
+    |   +-- SKILL.md                     # Peran, prinsip, alur bimbingan
+    |   +-- references/
+    |       +-- tahap-topik.md           # Bimbingan pemilihan topik
+    |       +-- tahap-proposal.md        # Proposal & Bab 1
+    |       +-- tahap-metodologi.md      # Tinjauan pustaka & metode
+    |       +-- tahap-eksekusi.md        # Pengumpulan data & Bab 4
+    |       +-- tahap-finalisasi.md      # Bab 5, pemeriksaan akhir, persiapan ujian
+    +-- dosen-penguji/
+        +-- SKILL.md                     # Peran, mode operasi, gaya bertanya
+        +-- references/
+            +-- format-sidang.md         # Prosedur simulasi sidang
+            +-- rubrik-penilaian.md      # Rubrik 7 dimensi + pemetaan verdict
+            +-- bank-pertanyaan.md       # Pola pertanyaan penguji per jenis riset
 ```
 
 ## Lisensi

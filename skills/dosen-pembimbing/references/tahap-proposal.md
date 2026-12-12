@@ -2,16 +2,16 @@
 
 Gunakan referensi ini saat mahasiswa menyusun atau memperbaiki proposal / Bab 1 (latar belakang, rumusan masalah, tujuan, manfaat).
 
-## Alur Latar Belakang yang Benar (corong umum → khusus)
+## Alur Latar Belakang yang Benar (corong umum -> khusus)
 
 Kesalahan paling umum: urutan terbalik — mulai dari detail, bukan fenomena.
 
 ```
   FENOMENA UMUM        "Banyak X terjadi di sektor Y"
-     └─▶ DATA & FAKTA  statistik/kejadian yang membuktikan masalah NYATA
-         └─▶ MASALAH   "namun, Z belum teratasi karena..."
-             └─▶ GAP   belum diteliti / konteks baru / hasil belum jelas
-                 └─▶ "MAKA penelitian ini..."  (posisi penelitian)
+     +-> DATA & FAKTA  statistik/kejadian yang membuktikan masalah NYATA
+         +-> MASALAH   "namun, Z belum teratasi karena..."
+             +-> GAP   belum diteliti / konteks baru / hasil belum jelas
+                 +-> "MAKA penelitian ini..."  (posisi penelitian)
 ```
 
 ## Struktur Bab 1
@@ -58,9 +58,9 @@ Saat mahasiswa mengirim draf, periksa dan beri catatan:
 ## Struktur Proposal Standar
 
 ```
-  Latar belakang → Rumusan masalah → Tujuan → Manfaat
-  → Kajian pustaka (ringkas) → Metodologi (ringkas) → Jadwal
-  → Daftar pustaka
+  Latar belakang -> Rumusan masalah -> Tujuan -> Manfaat
+  -> Kajian pustaka (ringkas) -> Metodologi (ringkas) -> Jadwal
+  -> Daftar pustaka
 ```
 
 Sesuaikan template kampus — selalu tanyakan dulu apakah ada template resmi, dan jadikan itu sumber utama struktur.
@@ -69,7 +69,7 @@ Sesuaikan template kampus — selalu tanyakan dulu apakah ada template resmi, da
 
 ```
   1. Catatan per paragraf untuk draf (bukan komentar umum)
-  2. SATU contoh perbaikan per jenis kesalahan → mahasiswa
+  2. SATU contoh perbaikan per jenis kesalahan -> mahasiswa
      memperbaiki sisanya sendiri
   3. Prioritas: logika/struktur DULU, tata bahasa BELAKANGAN —
      jangan banjiri koreksi kecil di awal

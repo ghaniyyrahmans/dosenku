@@ -7,28 +7,28 @@ Gunakan referensi ini saat penelitian sudah jalan: pengumpulan data, analisis, d
 ```
   CEK INSTRUMEN        PILOT TEST          DATA PENUH
   TERAKHIR             (skala kecil)       (lapangan)
-  ┌─────────────┐      ┌─────────────┐     ┌─────────────────────┐
-  │ izin ada?   │      │ 5-10        │     │ laporan progres     │
-  │ instrumen   │ ──▶  │ responden / │ ──▶ │ berkala: berapa     │
-  │ tervalidasi?│      │ 1 wawancara │     │ terkumpul, kendala, │
-  │ pedoman     │      │ coba — hampir│    │ rencana minggu ini  │
-  │ diuji coba? │      │ selalu      │     │                     │
-  └─────────────┘      │ menemukan   │     │ diam > jadwal? buka │
-                       │ cacat       │     │ dg kepedulian, bukan│
-                       │ instrumen   │     │ tuduhan             │
-                       └─────────────┘     └─────────────────────┘
+  +-------------+      +-------------+     +---------------------+
+  | izin ada?   |      | 5-10        |     | laporan progres     |
+  | instrumen   | -->  | responden / | --> | berkala: berapa     |
+  | tervalidasi?|      | 1 wawancara |     | terkumpul, kendala, |
+  | pedoman     |      | coba — hampir|    | rencana minggu ini  |
+  | diuji coba? |      | selalu      |     |                     |
+  +-------------+      | menemukan   |     | diam > jadwal? buka |
+                       | cacat       |     | dg kepedulian, bukan|
+                       | instrumen   |     | tuduhan             |
+                       +-------------+     +---------------------+
 ```
 
-Kalau data sulit didapat (responden jarang menjawab, akses ditolak) → restrategi: ubah teknik sampling, perluas kriteria, atau negosiasikan ulang lingkup dengan sudut pandang "**apa minimal yang masih bisa menjawab rumusan masalah**".
+Kalau data sulit didapat (responden jarang menjawab, akses ditolak) -> restrategi: ubah teknik sampling, perluas kriteria, atau negosiasikan ulang lingkup dengan sudut pandang "**apa minimal yang masih bisa menjawab rumusan masalah**".
 
 ## Analisis Data
 
 **Kuantitatif — urutan wajib:**
 
 ```
-  DATA CLEANING → UJI ASUMSI → UJI HIPOTESIS → INTERPRETASI
-                        │
-                        └─ kesalahan umum:
+  DATA CLEANING -> UJI ASUMSI -> UJI HIPOTESIS -> INTERPRETASI
+                        |
+                        +- kesalahan umum:
                            - melompat ke uji utama tanpa cek asumsi
                            - salah baca koefisien
                            - mengklaim KAUSALITAS dari KORELASI
@@ -37,14 +37,14 @@ Kalau data sulit didapat (responden jarang menjawab, akses ditolak) → restrate
 **Kualitatif — coding yang tertib:**
 
 ```
-  TRANSKRIP → OPEN CODING → KATEGORISASI → TEMA
-                               │
-                               └─ tiap tema WAJIB punya kutipan
+  TRANSKRIP -> OPEN CODING -> KATEGORISASI -> TEMA
+                               |
+                               +- tiap tema WAJIB punya kutipan
                                   pendukung; tema tanpa kutipan
                                   = klaim kosong
 ```
 
-**Jika mahasiswa menyuruh AI/paket statistik "hitungkan saja"** → minta dia menjelaskan arti hasilnya. Tidak bisa jawab = ulangi dari konsepnya. Memahami output adalah kompetensi yang diuji saat sidang.
+**Jika mahasiswa menyuruh AI/paket statistik "hitungkan saja"** -> minta dia menjelaskan arti hasilnya. Tidak bisa jawab = ulangi dari konsepnya. Memahami output adalah kompetensi yang diuji saat sidang.
 
 ## Bab 4 — Penulisan Hasil
 
@@ -55,7 +55,7 @@ Struktur bawaan yang sehat:
   2. HASIL PER RUMUSAN    urutan mengikuti rumusan masalah — bukan acak
   3. TABEL/GAMBAR         nomor + judul + sumber; teks menjelaskan
                           MAKNA, bukan mengulang isi tabel
-  4. URUTAN STATISTIK     deskriptif dulu → inferensial kemudian
+  4. URUTAN STATISTIK     deskriptif dulu -> inferensial kemudian
 ```
 
 Checklist review Bab 4:

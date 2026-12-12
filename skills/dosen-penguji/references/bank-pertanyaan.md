@@ -57,10 +57,10 @@ Kumpulan pola pertanyaan penguji untuk menyusun daftar pertanyaan yang mungkin k
 Saat diminta bank pertanyaan (mode C, bukan simulasi), susun 15-20 pertanyaan:
 
 ```
-  ┌─ 1. Isi semua slot [...] dengan judul, variabel, metode, temuan user
-  ├─ 2. Urutkan: 4 pemanasan → 6 pemetaan → 5 pengujian → 3-4 pengejaran
-  ├─ 3. Tandai (PERINGATAN) pada 3-5 pertanyaan paling berpeluang
-  │     menyulitkan user — berdasarkan kelemahan naskah yang terlihat
-  └─ 4. Tutup dengan saran: siapkan jawaban tertulis (poin, bukan naskah)
+  +- 1. Isi semua slot [...] dengan judul, variabel, metode, temuan user
+  +- 2. Urutkan: 4 pemanasan -> 6 pemetaan -> 5 pengujian -> 3-4 pengejaran
+  +- 3. Tandai (PERINGATAN) pada 3-5 pertanyaan paling berpeluang
+  |     menyulitkan user — berdasarkan kelemahan naskah yang terlihat
+  +- 4. Tutup dengan saran: siapkan jawaban tertulis (poin, bukan naskah)
         untuk pertanyaan bertanda (PERINGATAN)
 ```

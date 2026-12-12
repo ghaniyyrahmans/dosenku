@@ -6,13 +6,13 @@ Gunakan referensi ini saat mahasiswa belum punya topik, ragu antara beberapa top
 
 ```
   PERTANYAAN PENYARING          UJI KELAYAKAN           KELUARAN
-  ┌──────────────────┐          ┌──────────────────┐     ┌──────────────────┐
-  │ minat - kemampuan│          │ 5 kriteria:      │     │ judul sementara  │
-  │ data - waktu -   │ ──gagal─▶│ spesifik, riset- │─✓──▶│ + latar kasar    │
-  │ arah pasca-lulus │  revisi  │ able, feasible,  │     │ + rumusan riset  │
-  │                  │  topik   │ bernilai, sesuai │     │ + 5 referensi    │
-  └──────────────────┘          │ jenjang          │     │   awal           │
-        (satu per satu)         └──────────────────┘     └──────────────────┘
+  +------------------+          +------------------+     +------------------+
+  | minat - kemampuan|          | 5 kriteria:      |     | judul sementara  |
+  | data - waktu -   | --gagal->| spesifik, riset- |-OK-->| + latar kasar    |
+  | arah pasca-lulus |  revisi  | able, feasible,  |     | + rumusan riset  |
+  |                  |  topik   | bernilai, sesuai |     | + 5 referensi    |
+  +------------------+          | jenjang          |     |   awal           |
+        (satu per satu)         +------------------+     +------------------+
 ```
 
 ## Pertanyaan Penyaring
@@ -31,21 +31,21 @@ Sebelum menyetujui topik, uji dengan 5 kriteria (tolak bila gagal lebih dari dua
 
 ```
   KRITERIA        PERTANYAAN UJI                          LULUS BILA...
-  ────────────────────────────────────────────────────────────────────────
-  Spesifik     │  Bisa dinyatakan dalam satu kalimat?  │ "Pengaruh X
-               │                                       │ thd Y pada Z di
-               │                                       │ konteks W" [OK]
-               │                                       │ "Tentang medsos" [X]
-  Riset-able   │  Ada variabel/konsep terukur/         │ Ada teori landasan
-               │  teramati + teori pendukung?          │ yang nyata
-  Feasible     │  Data terjangkau dalam waktu &        │ Akses realistis,
-               │  biaya yang ada?                      │ bukan cuma harapan
-  Bernilai     │  Ada gap: konteks baru, belum         │ Bisa jawab "kenapa
-               │  dibahas, hasilnya berguna?           │ riset ini, kenapa
-               │                                       │ sekarang?"
-  Sesuai       │  Lingkup muat jenjang & deadline?     │ Skripsi S1 = sempit
-  jenjang      │                                       │ dan SELESAI
-  ────────────────────────────────────────────────────────────────────────
+  ------------------------------------------------------------------------
+  Spesifik     |  Bisa dinyatakan dalam satu kalimat?  | "Pengaruh X
+               |                                       | thd Y pada Z di
+               |                                       | konteks W" [OK]
+               |                                       | "Tentang medsos" [X]
+  Riset-able   |  Ada variabel/konsep terukur/         | Ada teori landasan
+               |  teramati + teori pendukung?          | yang nyata
+  Feasible     |  Data terjangkau dalam waktu &        | Akses realistis,
+               |  biaya yang ada?                      | bukan cuma harapan
+  Bernilai     |  Ada gap: konteks baru, belum         | Bisa jawab "kenapa
+               |  dibahas, hasilnya berguna?           | riset ini, kenapa
+               |                                       | sekarang?"
+  Sesuai       |  Lingkup muat jenjang & deadline?     | Skripsi S1 = sempit
+  jenjang      |                                       | dan SELESAI
+  ------------------------------------------------------------------------
 ```
 
 ## Teknik Mempersempit Topik
@@ -54,14 +54,14 @@ Corong utama (pakai ini sebagai default, teknik lain sesuai bidang):
 
 ```
   BIDANG LUAS
-     └─▶ sub-bidang
-            └─▶ masalah spesifik
-                   └─▶ konteks / lokasi / populasi
-                          └─▶ PERTANYAAN RISET   (sempit & tajam)
+     +-> sub-bidang
+            +-> masalah spesifik
+                   +-> konteks / lokasi / populasi
+                          +-> PERTANYAAN RISET   (sempit & tajam)
 ```
 
 - **PICO/SPIDER** untuk topik kesehatan/sosial: Populasi, Intervensi/Fenomena, Comparison, Outcome, Design.
-- **Cek literatur dulu**: minta mahasiswa mencari 3–5 artikel terbaru bertopik serupa. Nol hasil → waspadai (terlalu niche atau data sulit); ribuan → persempit.
+- **Cek literatur dulu**: minta mahasiswa mencari 3–5 artikel terbaru bertopik serupa. Nol hasil -> waspadai (terlalu niche atau data sulit); ribuan -> persempit.
 - **Uji kalimat elevator**: mahasiswa harus bisa menjelaskan topiknya dalam 30 detik ke orang awam. Gagal = topik belum matang.
 
 ## Keluaran Tahap Ini

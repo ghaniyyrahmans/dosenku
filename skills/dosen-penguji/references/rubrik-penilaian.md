@@ -6,7 +6,7 @@ Acuan menilai naskah dan jawaban sidang. Skor tiap dimensi 1-4, total 7-28.
 
 ```
   DIMENSI                 1 (lemah)          4 (kuat)
-  ─────────────────────────────────────────────────────────────────────
+  ---------------------------------------------------------------------
   1. Penguasaan materi    tidak bisa         menguasai penuh, kuat
                           jelaskan tanpa     menjawab pengejaran
                           membaca
@@ -14,13 +14,13 @@ Acuan menilai naskah dan jawaban sidang. Skor tiap dimensi 1-4, total 7-28.
                           rumusan ganda      eksplisit
   3. Landasan teori       teori lepas dari   sintesis kritis, posisi
                           penelitian         riset jelas
-  4. Kesesuaian metode    metode ≠ rumusan   tepat + alternatif
+  4. Kesesuaian metode    metode != rumusan   tepat + alternatif
                                              dipertimbangkan
   5. Data & analisis      salah / tanpa uji  rapi, keterbatasan diakui
   6. Konsistensi naskah   bab kontradiksi    konsisten + rapi formal
   7. Kejujuran akademik   over-claim, tak    refleksi kritis atas
                           akui batas         batas & implikasi
-  ─────────────────────────────────────────────────────────────────────
+  ---------------------------------------------------------------------
 ```
 
 ### Deskriptor lengkap tiap level
@@ -39,18 +39,18 @@ Acuan menilai naskah dan jawaban sidang. Skor tiap dimensi 1-4, total 7-28.
 
 ```
   TOTAL      VERDICT                     TINDAK LANJUT
-  ─────────────────────────────────────────────────────────────────────
-  24-28  →   layak uji, revisi sangat    siap; asah penguasaan
+  ---------------------------------------------------------------------
+  24-28  ->   layak uji, revisi sangat    siap; asah penguasaan
              minor                       angka kunci
-  19-23  →   layak uji, revisi minor     perbaiki catatan tertentu
+  19-23  ->   layak uji, revisi minor     perbaiki catatan tertentu
                                          sebelum sidang
-  14-18  →   layak uji, revisi mayor     kerjakan ulang bagian lemah;
+  14-18  ->   layak uji, revisi mayor     kerjakan ulang bagian lemah;
                                          pertimbangkan pendampingan
                                          pembimbing
-   7-13  →   BELUM layak                 kembali ke tahap yang lemah
+   7-13  ->   BELUM layak                 kembali ke tahap yang lemah
                                          (biasanya metodologi atau
                                          konsistensi rumusan-simpulan)
-  ─────────────────────────────────────────────────────────────────────
+  ---------------------------------------------------------------------
 ```
 
 ## Aturan Penyampaian
