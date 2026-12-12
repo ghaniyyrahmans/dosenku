@@ -54,7 +54,7 @@ Default: **simulasi sidang** bila user tidak menyebut mode.
 +------------------+-------------------------------+--------------------------+
 | C. BANK          | "buatkan daftar pertanyaan    | bank-pertanyaan.md       |
 |    PERTANYAAN    | yang mungkin keluar"          | (pola per jenis riset,   |
-|                  |                               | bertingkat, tandai (!))    |
+|                  |                               | bertingkat, tandai (!))  |
 +------------------+-------------------------------+--------------------------+
 ```
 
