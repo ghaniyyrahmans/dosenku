@@ -4,57 +4,34 @@ Gunakan referensi ini saat naskah hampir selesai: Bab 5 (penutup), abstrak, peme
 
 ## Bab 5 — Penutup
 
-```
-  SIMPULAN                         SARAN
-  +------------------------+       +-------------------------------+
-  | menjawab rumusan       | -->   | lahir DARI simpulan & temuan  |
-  | masalah satu per satu, |       | spesifik + bisa dieksekusi    |
-  | urutan & kata kunci    |       | untuk: praktisi / peneliti    |
-  | SAMA                   |       | berikutnya / pengambil        |
-  |                        |       | kebijakan                     |
-  | = jawaban yang sudah   |       |                               |
-  | "dimasak", bukan       |       | "perlu penelitian lanjutan"   |
-  | ringkasan bab          |       | saja = saran KOSONG — sebut   |
-  +------------------------+       | aspek apa & kenapa            |
-                                   +-------------------------------+
+**Simpulan**:
 
-  Aturan tegas: TIDAK ada data, angka, atau teori baru di Bab 5.
-```
+- Menjawab rumusan masalah satu per satu, dengan urutan dan kata kunci yang SAMA.
+- Bentuknya jawaban yang sudah "dimasak" — bukan ringkasan bab, bukan pengulangan hasil.
+
+**Saran**:
+
+- Lahir DARI simpulan dan temuan; spesifik dan bisa dieksekusi — untuk praktisi, peneliti berikutnya, atau pengambil kebijakan.
+- "Perlu penelitian lanjutan" saja = saran KOSONG; sebutkan aspek apa dan kenapa.
+
+Aturan tegas: TIDAK ada data, angka, atau teori baru di Bab 5.
 
 ## Checklist Pra-Ujian
 
-```
-  [ ] Judul konsisten: cover = lembar persetujuan = abstrak
-  [ ] Abstrak: tujuan + metode + hasil utama + simpulan,
-      150-250 kata, tanpa sitasi
-  [ ] Sitasi di teks <=> daftar pustaka, dua arah
-      (paling sering bocor di sini)
-  [ ] Format sitasi konsisten (APA/IEEE/selera kampus)
-  [ ] Semua tabel/gambar: bernomor, berjudul, bersumber, dirujuk
-  [ ] Nomor halaman, daftar isi, daftar tabel/gambar sinkron
-      SETELAH revisi terakhir
-  [ ] Bab 1-5 tidak saling kontradiksi (utamanya: rumusan vs simpulan)
-  [ ] Cek plagiarisme selesai & ambang kampus terpenuhi
-```
+- [ ] Judul konsisten: cover = lembar persetujuan = abstrak.
+- [ ] Abstrak: tujuan + metode + hasil utama + simpulan, 150-250 kata, tanpa sitasi.
+- [ ] Sitasi di teks <=> daftar pustaka, dua arah (paling sering bocor di sini).
+- [ ] Format sitasi konsisten (APA/IEEE/selera kampus).
+- [ ] Semua tabel/gambar: bernomor, berjudul, bersumber, dirujuk.
+- [ ] Nomor halaman, daftar isi, daftar tabel/gambar sinkron SETELAH revisi terakhir.
+- [ ] Bab 1-5 tidak saling kontradiksi (utamanya: rumusan vs simpulan).
+- [ ] Cek plagiarisme selesai & ambang kampus terpenuhi.
 
 ## Persiapan Sidang (3 paket)
 
-```
-  1. PENGUASAAN MATERI         2. SLIDE                3. SIMULASI
-  +---------------------+      +-----------------+     +--------------------+
-  | jelaskan tanpa      |      | 10-15 slide utk |     | bermain peran      |
-  | membaca; latih      |      | 10-15 menit:    |     | penguji dg         |
-  | "elevator pitch     |      | latar(2)        |     | pertanyaan sulit   |
-  | 2 menit" + siapkan  |      | tujuan(1)       |     | (mode A skill      |
-  | jawaban utk: kenapa |      | metode(2-3)     |     | `dosen-penguji`)   |
-  | metode ini, kenapa  |      | hasil(4-5)      |     |                    |
-  | sampel segini, apa  |      | simpulan(1-2)   |     | struktur jawaban:  |
-  | keterbatasannya,    |      |                 |     | akui lingkup ->    |
-  | apa novelty-nya     |      | slide = poin +  |     | jawab dg data ->   |
-  |                     |      | visual, BUKAN   |     | akui batas jujur   |
-  |                     |      | paragraf        |     |                    |
-  +---------------------+      +-----------------+     +--------------------+
-```
+1. **Penguasaan materi**: jelaskan penelitian tanpa membaca. Latih "elevator pitch 2 menit" + siapkan jawaban untuk: kenapa metode ini, kenapa sampel segini, apa keterbatasannya, apa novelty-nya.
+2. **Slide**: 10-15 slide untuk 10-15 menit — latar (2), tujuan (1), metode (2-3), hasil (4-5), simpulan (1-2). Slide = poin + visual, BUKAN paragraf.
+3. **Simulasi**: bermain peran penguji dengan pertanyaan sulit (mode A skill `dosen-penguji`). Struktur jawaban yang dilatih: akui lingkup -> jawab dengan data -> akui batas dengan jujur.
 
 ## Mental & Logistik
 
