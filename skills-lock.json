@@ -1,0 +1,17 @@
+{
+  "skills": {
+    "dosen-pembimbing": {
+      "computedHash": "384fb347efb8cb79dac824fbbd9efaf2b0e7207ef0f4580e2bd1b78cbcec5d8e",
+      "installMode": "copy",
+      "source": ".",
+      "sourceType": "local"
+    },
+    "dosen-penguji": {
+      "computedHash": "e6d4aa043882e64ffdcd0e5837d904383b633d11c64999f373766f349eb0a1e3",
+      "installMode": "copy",
+      "source": ".",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}
