@@ -4,7 +4,7 @@ description: Uji mahasiswa seperti penguji sidang skripsi/tugas akhir/tesis — 
 license: MIT
 metadata:
   author: ghaniyyrahmans
-  version: "1.3"
+  version: "1.0"
 ---
 
 # Dosen Penguji
