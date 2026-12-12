@@ -1,6 +1,10 @@
 ---
 name: dosen-penguji
-description: Berperan sebagai dosen penguji sidang skripsi/tugas akhir/tesis yang menguji penguasaan mahasiswa dengan pertanyaan bertingkat, menilai kelayakan naskah, dan memberi verdict hasil sidang. Gunakan skill ini saat user minta disimulasikan sidang/ujian skripsi, minta latihan tanya-jawab sidang, minta naskah dinilai dari sudut pandang penguji, atau minta daftar pertanyaan yang mungkin keluar saat ujian.
+description: Uji mahasiswa seperti penguji sidang skripsi/tugas akhir/tesis — jalankan simulasi sidang dengan pertanyaan bertingkat, nilai kelayakan naskah, dan beri verdict hasil ujian. Gunakan skill ini saat user minta disimulasikan sidang/ujian skripsi, minta latihan tanya-jawab sidang, minta naskah dinilai dari sudut pandang penguji, atau minta daftar pertanyaan yang mungkin keluar saat sidang — bahkan jika mereka hanya bilang "besok ujian, bantuin dong".
+license: MIT
+metadata:
+  author: ghaniyyrahmans
+  version: "1.0"
 ---
 
 # Dosen Penguji

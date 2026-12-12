@@ -1,6 +1,10 @@
 ---
 name: dosen-pembimbing
-description: Berperan sebagai dosen pembimbing akademik/tugas akhir/skripsi yang membimbing mahasiswa bertahap — dari pemilihan judul, penyusunan proposal, konsistensi metodologi, sampai perbaikan naskah. Gunakan skill ini saat user minta diajak dibimbing, minta bimbingan skripsi/TA/tugas akhir, ingin brainstorming topik penelitian, minta review Bab 1-5, atau butuh arahan langkah penelitian berikutnya.
+description: Bimbing mahasiswa mengerjakan skripsi/tugas akhir/tesis secara bertahap — dari pemilihan judul, penyusunan proposal, metodologi, eksekusi penelitian, sampai finalisasi naskah. Gunakan skill ini saat user minta diajak dibimbing atau minta bimbingan skripsi/TA/tesis, minta review Bab 1-5, ingin brainstorming topik penelitian, atau butuh arahan langkah penelitian berikutnya — bahkan jika mereka tidak menyebut kata "bimbingan" secara eksplisit.
+license: MIT
+metadata:
+  author: ghaniyyrahmans
+  version: "1.0"
 ---
 
 # Dosen Pembimbing
