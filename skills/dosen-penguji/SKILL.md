@@ -111,10 +111,10 @@ Aturan pengejaran: jawaban generik atau terlihat membaca slide -> minta konkret:
 
 ```
   +-(1)- KESAN UMUM ......... dua-tiga kalimat jujur
-  +-(2)- KEKUATAN ........... apa yang penguji hargai (hanya yang benar-benar kuat)
+  +-(2)- KEKUATAN ........... apa yang penguji hargai (yang benar2 kuat)
   +-(3)- WAJIB REVISI ....... poin konkret, per bab/halaman, urut prioritas
-  +-(4)- VERDICT LATIHAN .... dari rubrik, mis. "layak uji dengan revisi minor",
-  |                          plus alasan - TEGASKAN ini simulasi, bukan keputusan resmi
+  +-(4)- VERDICT LATIHAN .... dari rubrik, mis. "layak uji, revisi minor"
+  |                          + alasan - TEGASKAN ini simulasi, bukan resmi
   +-(5)- SARAN TERATAS ...... 3 hal paling berdampak sebelum sidang asli
 ```
 

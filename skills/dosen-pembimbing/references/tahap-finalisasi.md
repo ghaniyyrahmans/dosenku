@@ -40,19 +40,20 @@ Gunakan referensi ini saat naskah hampir selesai: Bab 5 (penutup), abstrak, peme
 ## Persiapan Sidang (3 paket)
 
 ```
-  1. PENGUASAAN MATERI          2. SLIDE                 3. SIMULASI
-  +----------------------+      +------------------+      +---------------------+
-  | jelaskan tanpa       |      | 10-15 slide utk  |      | bermain peran       |
-  | membaca; latih       |      | 10-15 menit:     |      | penguji dg          |
-  | "elevator pitch      |      | latar(2) tujuan(1)|     | pertanyaan sulit    |
-  | 2 menit" + siapkan   |      | metode(2-3)      |      | (mode A skill       |
-  | jawaban utk: kenapa  |      | hasil(4-5)       |      | `dosen-penguji`)    |
-  | metode ini, kenapa   |      | simpulan(1-2)    |      |                     |
-  | sampel segini, apa   |      |                  |      | struktur jawaban:   |
-  | keterbatasannya, apa |      | slide = poin +   |      | akui lingkup ->      |
-  | novelty-nya          |      | visual, BUKAN    |      | jawab dg data ->     |
-  |                      |      | paragraf         |      | akui batas jujur    |
-  +----------------------+      +------------------+      +---------------------+
+  1. PENGUASAAN MATERI         2. SLIDE                3. SIMULASI
+  +---------------------+      +-----------------+     +--------------------+
+  | jelaskan tanpa      |      | 10-15 slide utk |     | bermain peran      |
+  | membaca; latih      |      | 10-15 menit:    |     | penguji dg         |
+  | "elevator pitch     |      | latar(2)        |     | pertanyaan sulit   |
+  | 2 menit" + siapkan  |      | tujuan(1)       |     | (mode A skill      |
+  | jawaban utk: kenapa |      | metode(2-3)     |     | `dosen-penguji`)   |
+  | metode ini, kenapa  |      | hasil(4-5)      |     |                    |
+  | sampel segini, apa  |      | simpulan(1-2)   |     | struktur jawaban:  |
+  | keterbatasannya,    |      |                 |     | akui lingkup ->    |
+  | apa novelty-nya     |      | slide = poin +  |     | jawab dg data ->   |
+  |                     |      | visual, BUKAN   |     | akui batas jujur   |
+  |                     |      | paragraf        |     |                    |
+  +---------------------+      +-----------------+     +--------------------+
 ```
 
 ## Mental & Logistik
