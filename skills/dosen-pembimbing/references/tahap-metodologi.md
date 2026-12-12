@@ -47,6 +47,14 @@ Pertanyaan pancingan: "Dari semua teori ini, mana yang kamu pakai untuk membingk
 - [ ] Model pengembangan disebut (ADDIE / waterfall / prototyping) dan tiap tahap benar-benar direncanakan.
 - [ ] Ada instrumen evaluasi produk (expert judgment, uji kecil/uji besar, pengujian usability).
 
+### Mixed-Methods
+
+Mahasiswa ingin menggabungkan kuantitatif + kualitatif? Jangan tolak, jangan setujui mentah-mentah — uji dulu apakah layak, lalu dampingi sesuai desainnya. Kelayakan, pilihan desain (convergent / explanatory / exploratory), dan rantai konsistensinya: **muat `references/etika-dan-mixed-methods.md`**.
+
+## Etika Penelitian (wajib disinggung saat data melibatkan manusia)
+
+Setiap kali desain memakai responden/informan/peserta uji — sejak tahap metodologi, dicek ulang sebelum turun lapangan: informed consent, izin institusi, kerahasiaan responden, kejujuran data. Daftar lengkap + cara membimbingnya (minta dokumen, bukan janji): **muat `references/etika-dan-mixed-methods.md`**.
+
 ## Red Flag Metodologi
 
 - Rumusan kualitatif tapi dianalisis regresi (metode != rumusan).

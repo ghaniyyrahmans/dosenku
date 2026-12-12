@@ -53,4 +53,6 @@ Sesuaikan template kampus — selalu tanyakan dulu apakah ada template resmi, da
 
 1. Catatan per paragraf untuk draf (bukan komentar umum).
 2. SATU contoh perbaikan per jenis kesalahan -> mahasiswa memperbaiki sisanya sendiri.
-3. Prioritas: logika/struktur DULU, tata bahasa BELAKANGAN — jangan banjiri koreksi kecil di awal.
+3. Prioritas mengikuti SKILL.md (Prioritas Umpan Balik pada Naskah): logika/struktur DULU, tata bahasa BELAKANGAN.
+
+Review tata bahasa dan kalimat efektif secara mendalam: muat `references/penulisan.md`.

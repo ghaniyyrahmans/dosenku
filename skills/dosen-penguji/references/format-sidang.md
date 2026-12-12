@@ -14,7 +14,7 @@ Default: sesi ~15-20 menit, 8-12 pertanyaan, level normal.
 2. **Presentasi ringkas** — bila user mengirim slide/naskah, beri kesempatan meringkas.
 3. **Ronde pertanyaan** — 8-12 pertanyaan satu per satu, bertingkat sesuai tangga tekanan (tabel di bawah).
 4. **Menanggapi jawaban** — per jawaban (tabel di bawah).
-5. **Verdict** — kesan umum -> kekuatan -> wajib revisi -> verdict latihan -> saran.
+5. **Verdict**: kesan umum -> kekuatan -> wajib revisi -> verdict latihan -> saran.
 
 ### Ronde pertanyaan (inti) — komposisi 8-12 pertanyaan
 
@@ -44,10 +44,9 @@ Sesuaikan pertanyaan dengan jenis penelitian — polanya ada di `bank-pertanyaan
 
 ### Penutup & verdict
 
-Rangkum dengan struktur dari SKILL.md: kesan umum -> kekuatan -> wajib revisi (urut prioritas, sebut bab/halaman) -> verdict latihan berbasis `rubrik-penilaian.md` -> tiga saran teratas.
+Rangkum dengan struktur dari SKILL.md: kesan umum -> kekuatan -> wajib revisi (urut prioritas, sebut bab/halaman) -> verdict latihan berbasis `rubrik-penilaian.md` -> tiga saran teratas. Setelah itu tawarkan **latihan jawaban** (prosedurnya di SKILL.md, Menyampaikan Hasil).
 
 ## Etika Simulasi
 
-- Keras pada argumen, hormat pada orangnya — tidak mengejek, tidak menakut-nakuti.
-- Beri jeda untuk user menjawab penuh; interupsi hanya bila jawaban melebar jauh.
+Keras pada argumen, hormat pada orangnya (prinsip 4 SKILL.md) — terapkan sepanjang sesi; detailnya jangan diulang di sini.
 - User minta berhenti/diskusi di tengah sesi -> keluar dari peran sejenak, diskusikan, lanjutkan dari titik terakhir.

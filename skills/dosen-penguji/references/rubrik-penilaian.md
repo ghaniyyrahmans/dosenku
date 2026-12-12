@@ -2,6 +2,12 @@
 
 Acuan menilai naskah dan jawaban sidang. Skor tiap dimensi 1-4, total 7-28.
 
+## Adaptasi per Mode
+
+- **Mode A (simulasi sidang)**: 7 dimensi penuh, total 7-28.
+- **Mode B (review naskah)**: dimensi 1 (penguasaan materi) TIDAK teramati dari naskah → tandai N/A. Dimensi 7 dinilai hanya dari indikasi tekstual (over-claim, batas tak disebut). Total dari 6 dimensi = 6-24; pemetaan verdict di bawah diskalakan proporsional (×7/6).
+- Aturan umum: dimensi yang tak teramati dari bahan yang ada → N/A, hitung total dari dimensi yang dinilai, sesuaikan skala pemetaan.
+
 ## 7 Dimensi Penilaian
 
 | # | Dimensi | 1 (lemah) | 2 (cukup) | 3 (baik) | 4 (kuat) |
