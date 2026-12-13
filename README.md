@@ -73,21 +73,21 @@ Penguji sidang yang tegas, lugas, adil — menguji hasil dengan rubrik, bukan pe
 
 ```bash
 # Pilih skill saat instalasi (interaktif)
-npx skills add <username>/dosenku
+npx skills add ghaniyyrahmans/dosenku
 
 # Atau langsung tentukan skill dan agent-nya
-npx skills add <username>/dosenku --skill dosen-pembimbing -a claude-code
-npx skills add <username>/dosenku --skill dosen-penguji -a claude-code
-npx skills add <username>/dosenku --skill asisten-statistika -a claude-code
+npx skills add ghaniyyrahmans/dosenku --skill dosen-pembimbing -a claude-code
+npx skills add ghaniyyrahmans/dosenku --skill dosen-penguji -a claude-code
+npx skills add ghaniyyrahmans/dosenku --skill asisten-statistika -a claude-code
 
 # Instal semua skill sekaligus
-npx skills add <username>/dosenku --skill '*' -a claude-code
+npx skills add ghaniyyrahmans/dosenku --skill '*' -a claude-code
 
 # Instal global agar tersedia di semua project
-npx skills add <username>/dosenku -g
+npx skills add ghaniyyrahmans/dosenku -g
 ```
 
-> Ganti `<username>` dengan username GitHub tempat repo ini di-push. Butuh Node.js 22.20+.
+> Ganti `ghaniyyrahmans` dengan username GitHub tempat repo ini di-push. Butuh Node.js 22.20+.
 >
 > `-a` adalah nama agent tujuan (`claude-code`, `codex`, `cursor`, `opencode`, dll — lihat daftar lengkap saat instalasi interaktif).
 
@@ -96,7 +96,7 @@ npx skills add <username>/dosenku -g
 Salin folder skill ke `.claude/skills/` di project kamu, atau `~/.claude/skills/` agar tersedia di semua project:
 
 ```bash
-git clone https://github.com/<username>/dosenku.git
+git clone https://github.com/ghaniyyrahmans/dosenku.git
 mkdir -p ~/.claude/skills
 cp -r dosenku/skills/* ~/.claude/skills/
 ```
