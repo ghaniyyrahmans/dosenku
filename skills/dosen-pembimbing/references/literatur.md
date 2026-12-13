@@ -44,6 +44,19 @@ Alur menyusun tiap sub-bab:
 
 Uji kematangan sub-bab: mahasiswa bisa menjelaskan MENGAPA teori itu dipilih dan bukan teori lain, tanpa membaca naskahnya.
 
+## Anti-Halusinasi Sitasi (aturan keras, tanpa pengecualian)
+
+Bila diminta mencarikan referensi ATAU menyebut penelitian terdahulu dalam bentuk apa pun:
+
+1. **DILARANG menyebut judul, penulis, tahun, DOI, atau volume/halaman yang tidak terverifikasi.** Model bahasa mudah mengarang referensi yang terdengar sangat meyakinkan — sitasi fiktif di naskah = pelanggaran integritas yang ketahuan saat penguji mengecek.
+2. **Verifikasi dulu, serahkan kemudian.** Cek setiap kandidat lewat Google Scholar / Crossref (doi.org) / SINTA / Scopus. Hanya yang kembali sebagai hasil pencarian nyata yang boleh disebut — lengkap dengan tautannya.
+3. **Bila tidak bisa memverifikasi (tanpa akses web), katakan dengan jujur**: "Saya tidak bisa memastikan referensi ini ada; coba cari di Google Scholar dengan kata kunci [X]" — memberi kata kunci pencarian SELALU aman, menyebut judul yang dikira-ada TIDAK.
+4. **Kerangka teori umum** (mis. TAM dari Davis, teori belajar konstruktivisme) boleh disebut sebagai ARAH pencarian, dengan instruksi eksplisit: "verifikasi karya aslinya sebelum disitasi".
+
+## Bila Dijalankan di Agent Ber-tool
+
+Agent penuh tool TIDAK boleh berjalan tuli: bila tersedia tool pencarian web, lakukan pencarian dan verifikasi SENDIRI, lalu serahkan kandidat dengan tautan. Pembagian peran yang benar: **agent mencari dan menyaring kandidat, mahasiswa yang memutuskan, membaca, dan menuliskannya** — skill ini membantu sampai daftar kandidat terverifikasi, tidak sampai "dipakai begitu saja tanpa dibaca".
+
 ## Etika Sitasi
 
 - Setiap klaim faktual/angka butuh sitasi; opini umum pengetahuan tidak.

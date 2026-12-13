@@ -1,6 +1,6 @@
 # Bank Pertanyaan
 
-Kumpulan pola pertanyaan penguji untuk menyusun daftar pertanyaan yang mungkin keluar. Isi bagian `[...]` dengan detail penelitian user sebelum menyajikan.
+Kumpulan pola pertanyaan penguji untuk menyusun daftar pertanyaan yang mungkin keluar. Isi bagian `[...]` dengan detail penelitian user sebelum menyajikan. Bank ini CETAK BIRU, bukan batas: untuk simulasi penuh, perbanyak variasi dari pola yang sama dengan detail penelitian user (variabel, konteks, temuan) — target 8-12 pertanyaan aktif per sesi, diambil dari stok lebih besar.
 
 ## Pola Universal (semua jenis penelitian)
 
@@ -11,6 +11,9 @@ Kumpulan pola pertanyaan penguji untuk menyusun daftar pertanyaan yang mungkin k
 5. "Apa kelemahan terbesar penelitian Anda — dan kenapa Anda tetap lanjut dengan desain itu?"
 6. "Kalau Anda mengulang penelitian ini, apa yang akan Anda ubah?"
 7. "Rumusan masalah Anda menanyakan X, tapi simpulan Anda berbicara tentang Y — tolong jelaskan."
+8. "Siapa peneliti terdahulu yang paling Anda andalkan, dan apa beda penelitian Anda dari mereka?"
+9. "Manfaat penelitian Anda di Bab 1 — mana yang benar-benar terwujud di hasil?"
+10. "Bagaimana Anda memastikan data yang Anda kumpulkan itu jujur dan lengkap?"
 
 ## Khusus Kuantitatif
 
@@ -19,6 +22,11 @@ Kumpulan pola pertanyaan penguji untuk menyusun daftar pertanyaan yang mungkin k
 - "Uji asumsi klasik apa yang Anda lalui, dan kenapa penting sebelum [uji utama]?"
 - "Koefisien [X] Anda 0,3 — artinya apa dalam bahasa praktis? Apakah itu besar?"
 - "Ini korelasi. Kenapa Anda menyimpulkan pengaruh?"
+- "Kenapa memilih [uji] dan bukan [uji alternatif yang lebih sederhana/umum]?"
+- "Nilai R square Anda 0,45 — berarti 55% sisanya apa? Apakah model Anda buruk?"
+- "Hipotesis [H2] Anda ditolak. Bagaimana Anda menjelaskannya di pembahasan?"
+- "Kenapa alpha yang Anda pakai 0,05, bukan 0,01?"
+- "Ada outlier di data Anda? Bagaimana Anda memperlakukannya?"
 
 ## Khusus Kualitatif
 
@@ -27,12 +35,21 @@ Kumpulan pola pertanyaan penguji untuk menyusun daftar pertanyaan yang mungkin k
 - "Triangulasi apa yang Anda lakukan, dan di bagian mana dalam naskah?"
 - "Sebagai peneliti, bagaimana Anda menjaga bias pribadi Anda tidak mewarnai interpretasi?"
 - "Temuan ini bisa ditransfer ke konteks apa — dan ke konteks apa tidak?"
+- "Tunjukkan satu tema Anda, lalu kutipan mana yang paling mewakilinya? Kenapa kutipan itu?"
+- "Kalau ada informan lain yang membantah temuan Anda, bagaimana Anda meresponsnya?"
+- "Kenapa [metode analisis ini] dan bukan analisis tematik sederhana?"
 
 ## Khusus RnD / Pengembangan
 
 - "Produk serupa sudah ada. Apa beda produk Anda, dan kenapa perlu dibuat?"
+- "Analisis kebutuhan Anda apa? Tunjukkan datanya — dari mana Anda tahu produk ini dibutuhkan?"
+- "Kenapa memilih model [ADDIE/4-D/prototyping]? Apa bedanya kalau pakai model lain?"
 - "Bagaimana produk ini diuji kelayakannya? Siapa expert-nya dan apa kriteria penilaiannya?"
+- "Expert menilai aspek [kepraktisan] cukup rendah. Apa yang Anda lakukan setelahnya?"
 - "Hasil uji coba menunjukkan [angka]. Apa batas klaim yang boleh diambil dari situ?"
+- "Tunjukkan produknya. Kalau saya mencoba [fitur X], apa yang terjadi?"
+- "Kenapa tidak mengadopsi produk yang sudah ada dan menyesuaikannya saja?"
+- "Kalau produk ini dipakai di konteks yang berbeda, apa yang perlu diubah dulu?"
 
 ## Menyusun Daftar untuk User
 
@@ -42,3 +59,5 @@ Saat diminta bank pertanyaan (mode C, bukan simulasi), susun 15-20 pertanyaan:
 2. Urutkan: 4 pemanasan -> 6 pemetaan -> 5 pengujian -> 3-4 pengejaran/batasan.
 3. Tandai **(!)** pada 3-5 pertanyaan paling berpeluang menyulitkan user — berdasarkan kelemahan naskah yang terlihat.
 4. Tutup dengan saran: siapkan jawaban tertulis (poin, bukan naskah) untuk pertanyaan bertanda **(!)**.
+
+Saat menyusun, cek juga `dosenku/profil.md`: jenis riset menentukan blok mana yang dipakai (jangan campur kuantitatif ke user RnD).

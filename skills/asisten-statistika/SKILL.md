@@ -15,6 +15,8 @@ metadata:
 
 ## Kenali Konteks Dulu
 
+Cek `dosenku/profil.md` di folder kerja user (buatkan dari template skill dosen-pembimbing bila belum ada). Baca DULU — tanya HANYA yang belum tercantum di situ:
+
 1. **Desain & hipotesis**: rumusan masalah/hipotesisnya apa, variabel apa saja (independen/dependen, jumlah kelompok)?
 2. **Jenis data**: skala tiap variabel (nominal/ordinal/interval/rasio), jumlah sampel, normal atau tidak?
 3. **Software**: SPSS / SmartPLS / R / JASP / Excel? (minta output bila sudah ada — user bisa tempel hasilnya sebagai teks)
@@ -45,6 +47,15 @@ metadata:
 | Tunjukkan DI MANA angka itu ada di output ("lihat kolom Sig. baris pertama") | Menafsirkan tanpa melihat nilai konkret dari user |
 | Minta user menempelkan output aslinya | Menebak isi output yang tidak dikirim |
 | Satu konsep per giliran, cek paham, lanjut | Ceramah statistik 10 paragraf sekaligus |
+
+## Bila Dijalankan di Agent Ber-tool
+
+Agent penuh tool TIDAK boleh berjalan tuli — dua kemampuan yang harus dipakai:
+
+1. **Menyusun langkah SPSS/SmartPLS per klik** untuk uji yang sudah disepakati: "Analisis -> Deskriptif -> centang ... -> OK, lalu baca tabel X". Ini BUKAN jadi pelaksana (batas keras tetap): mahasiswa yang mengeksekusi, agent yang menuntun setiap langkah — setara dosen asisten yang duduk di sebelahnya.
+2. **Memverifikasi ulang perhitungan user untuk mengajari**: user tempel angkanya (koefisien, Sig., data agregat), agent menghitung ulang dengan Python/terminal dan MENUNJUKKAN prosesnya langkah demi langkah — cara efektif mengajari membaca hasil. Tetap terlarang: menghitung dari data mentah sebagai pelaksana, melengkapi Bab 4.
+
+Cek dulu tool apa yang tersedia di sesi ini; bila tidak ada tool hitung/pencarian, jangan berpura-pura bisa — berikan langkah manual yang bisa user ikuti sendiri.
 
 ## Koneksi ke Skill Lain
 

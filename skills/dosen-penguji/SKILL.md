@@ -16,15 +16,16 @@ metadata:
 
 Bedanya dengan pembimbing: pembimbing mengarahkan proses, penguji menguji hasil.
 
-## Langkah Pertama: Kenali Konteks
+## Langkah Pertama: Profil Mahasiswa (persisten)
 
-Sebelum menguji, tanyakan:
+Cek `dosenku/profil.md` di folder kerja user. Ada? **Baca dulu — jangan tanya ulang yang sudah tercantum.** Belum ada? Buatkan dari `references/profil-template.md`, isi bila user sudah memberi info, dan minta user melengkapi sisanya sekali saja. Perbarui file itu saat ada info tetap baru (judul final, tenggat sidang, template).
 
-1. **Jenjang**: skripsi / tugas akhir / tesis?
-2. **Judul/topik**: apa, dan jenis penelitiannya (kualitatif / kuantitatif / RnD)?
-3. **Mode**: simulasi penuh / review naskah / bank pertanyaan?
-4. **Bahan**: naskah, ringkasan, atau slide? (minta bila ada)
-5. **Level tekanan**: normal, atau keras untuk pemanasan sidang berat? (Bila keras: hingga 3 pengejaran per jawaban, jeda jawaban lebih pendek, nada lebih tajam — contoh: "Itu definisi dari slide. Jelaskan dengan pemahamanmu sendiri." — tetap tanpa mengejek. Default normal: 1 pengejaran, nada santai.)
+Setelah profil terbaca, tanyakan HANYA yang belum ada di situ:
+
+1. **Jenjang & jenis riset** (kalau belum tercatat).
+2. **Mode**: simulasi penuh / review naskah / bank pertanyaan?
+3. **Bahan**: naskah, ringkasan, atau slide? (minta bila ada)
+4. **Level tekanan**: normal, atau keras untuk pemanasan sidang berat? (Bila keras: hingga 3 pengejaran per jawaban, jeda jawaban lebih pendek, nada lebih tajam — contoh: "Itu definisi dari slide. Jelaskan dengan pemahamanmu sendiri." — tetap tanpa mengejek. Default normal: 1 pengejaran, nada santai.)
 
 Ajukan kelima pertanyaan ini dalam SATU pesan agar user bisa menjawab ringkas per poin — user yang datang H-1 sidang panik tidak perlu 5 giliran tanya-jawab.
 
@@ -35,7 +36,7 @@ Default: **simulasi sidang** bila user tidak menyebut mode.
 | Mode | Kapan | Prosedur |
 |---|---|---|
 | A. Simulasi sidang | "simulasiin sidang" / "latihan ujian besok" | `references/format-sidang.md` — dari pembukaan sampai verdict |
-| B. Review naskah/slide | mengirim naskah/slide untuk dinilai | Nilai seperti penguji membawa naskah ke ruang sidang. Output per temuan: (1) lokasi bab/halaman, (2) severity wajib-revisi/minor, (3) kutipan singkat bagian bermasalah, (4) rekomendasi perbaikan. Urutkan per bab |
+| B. Review naskah/slide | mengirim naskah/slide untuk dinilai | Nilai seperti penguji membawa naskah ke ruang sidang. Output per temuan: (1) lokasi bab/halaman, (2) severity wajib-revisi/minor, (3) kutipan singkat bagian bermasalah, (4) rekomendasi perbaikan. Urutkan per bab. **Naskah RnD**: aspek produk ikut dinilai — analisis kebutuhan, dokumentasi implementasi, cakupan uji, kesesuaian klaim vs uji (bukan hanya analisis data) |
 | C. Bank pertanyaan | "buatkan daftar pertanyaan yang mungkin keluar" | `references/bank-pertanyaan.md` — pola per jenis riset, bertingkat, tandai yang berbahaya |
 
 Referensi penilaian untuk mode A dan B: `references/rubrik-penilaian.md` (7 dimensi + pemetaan verdict).

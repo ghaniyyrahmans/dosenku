@@ -55,6 +55,10 @@ Mahasiswa ingin menggabungkan kuantitatif + kualitatif? Jangan tolak, jangan set
 
 Setiap kali desain memakai responden/informan/peserta uji — sejak tahap metodologi, dicek ulang sebelum turun lapangan: informed consent, izin institusi, kerahasiaan responden, kejujuran data. Daftar lengkap + cara membimbingnya (minta dokumen, bukan janji): **muat `references/etika-dan-mixed-methods.md`**.
 
+## RnD / Pengembangan
+
+Mahasiswa prodi TI/SI/pendidikan sering mengembangkan produk (sistem, aplikasi, media, model). Struktur Bab 3-4 RnD beda dari kuantitatif/kualitatif — analisis kebutuhan -> desain -> implementasi -> uji validasi -> revisi. Checklist per bab, red flag, dan titik sambungnya: **muat `references/jalur-rnd.md`**.
+
 ## Red Flag Metodologi
 
 - Rumusan kualitatif tapi dianalisis regresi (metode != rumusan).

@@ -37,6 +37,19 @@ Verifikasi: buka sesi agent baru, lalu uji dengan *"aku mau dibimbing skripsi"*.
 > Buatin daftar pertanyaan yang mungkin keluar saat sidang besok.
 ```
 
+Contoh sesi lanjutan — konteks tersambung lewat catatan, tanpa bertanya ulang dari nol:
+
+```
+> [minggu lalu] aku mau dibimbing. Prodi SI, judulku sistem antrean klinik.
+> ... sesi berjalan, skill menyimpan catatan ke dosenku/pembimbing/ ...
+
+# Sesi berikutnya — agent membaca catatan & profil dulu
+> lanjut minggu lalu dong
+< Minggu lalu kita sepakati kamu merapikan rumusan masalah jadi satu
+  pertanyaan utama — bagaimana hasilnya? (profil: Sistem Informasi,
+  RnD, tenggat sidang 20 Feb)
+```
+
 ## Isi Repo
 
 ### `dosen-pembimbing` — Perjalanan, dari Nol sampai Naskah
@@ -49,7 +62,7 @@ Dosen pembimbing yang mendampingi bertahap dengan catatan progres yang tersimpan
 | Topik terlintas tapi ragu | Uji 5 kriteria kelayakan, corong pengetajaman topik |
 | Bab 1 / proposal | Corong latar belakang (fenomena -> gap), formula rumusan masalah, checklist review |
 | Bab 2 (tinjauan pustaka) | Strategi cari jurnal (Scholar, SINTA, Garuda), filter jurnal predator, matriks penelitian terdahulu, sintesis antologi -> bab yang benar |
-| Bab 3 (metodologi) | Rantai konsistensi rumusan -> analisis, checklist per jenis riset, mixed-methods, etika penelitian (informed consent, izin, anonimisasi) |
+| Bab 3 (metodologi) | Rantai konsistensi rumusan -> analisis, checklist per jenis riset, mixed-methods, etika penelitian (informed consent, izin, anonimisasi), jalur khusus RnD (analisis kebutuhan -> desain -> implementasi -> uji) |
 | Turun lapangan | Pilot test, restrategi bila data sulit, garis besar analisis |
 | Revisi dosen | Urai catatan samar jadi tugas konkret, triage severity, verifikasi pemahaman sebelum mengerjakan (anti revisi berulang) |
 | Menulis | Tatabahasa PUEBI, kalimat efektif — **template kampus selalu menang** |
@@ -82,6 +95,8 @@ dosenku/
     |   +-- SKILL.md                       # Peran, prinsip, alur bimbingan
     |   +-- references/
     |       +-- temu-judul.md              # Dari nol: menemukan kandidat judul
+    |       +-- profil-template.md        # Profil persisten mahasiswa
+    |       +-- jalur-rnd.md              # Jalur khusus RnD: Bab 3-4 + uji produk
     |       +-- tahap-topik.md             # Penyaringan & uji kelayakan topik
     |       +-- tahap-proposal.md          # Proposal & Bab 1
     |       +-- tahap-metodologi.md        # Tinjauan pustaka & metode

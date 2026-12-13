@@ -21,8 +21,45 @@ Acuan memetakan desain riset -> uji yang sah. Aturan emas: tanyakan skala data d
 | Prediksi (2+ prediktor) | regresi linier berganda | regresi ordinal/logistik (sesuai skala Y) |
 | Efek variabel laten/persepsi | SEM-PLS (SmartPLS) | — |
 | Uji beda skor rata-rata 1 sampel vs standar | uji-t satu sampel | uji tanda/Wilcoxon |
+| Uji proporsi terhadap nilai standar | z-test proporsi 1 sampel | uji binomial |
+| Bandingkan proporsi 2 kelompok | z-test proporsi 2 sampel | chi-square (2x2) / uji Fisher bila sel kecil |
 
 Catatan frekuensi (data kategorikal): chi-square goodness-of-fit (1 variabel), chi-square independensi (2 variabel kategorikal).
+
+## Post-hoc: setelah ANOVA/Kruskal-Wallis Signifikan
+
+ANOVA signifikan hanya bilang "ada beda di SUATU tempat" — post-hoc yang menjawab DI MANA:
+
+| Kondisi | Uji post-hoc |
+|---|---|
+| Varians homogen, kelompok sama banyak | Tukey HSD (paling umum) |
+| Varians homogen, kelompok beda banyak | Bonferroni (konservatif) / Scheffe |
+| Varians TIDAK homogen | Games-Howell |
+| Kruskal-Wallis (non-parametrik) | Dunn (dengan koreksi Bonferroni) |
+
+Aturan: jangan pakai uji-t berulang sebagai gantinya — tiap perbandingan tambahan menggelembungkan error Type I.
+
+## Effect Size: SIGNIFIKAN belum CUKUP
+
+P value hanya bilang efek itu "ada" — effect size menjawab "seberapa besar", dan penguji sering menanyakannya. Wajib dilaporkan bersama uji utama:
+
+| Statistik | Kecil | Sedang | Besar | Untuk |
+|---|---|---|---|---|
+| Cohen's d | 0,2 | 0,5 | 0,8 | uji-t |
+| eta kuadrat (η²) | 0,01 | 0,06 | 0,14 | ANOVA |
+| r | 0,10 | 0,30 | 0,50 | korelasi |
+| f² | 0,02 | 0,15 | 0,35 | regresi/PLS |
+
+Interpretasi yang jujur: efek kecil pada sampel besar bisa signifikan tapi praktis remeh; efek besar pada sampel kecil menjanjikan tapi butuh replikasi. Kalimat Bab 4 yang baik menyertakan keduanya: "beda signifikan (t(58) = 3,1, p = 0,003, d = 0,8 — efek besar)".
+
+## Power & Ukuran Sampel (di desain, bukan sesudah)
+
+Ukuran sampel sebaiknya DIHITUNG sebelum pengumpulan data, bukan asal "100 responden":
+
+- **Cara paling praktis untuk skripsi**: pakai G*Power / software kalkulasi online — input: efek yang diharapkan (biasanya medium, d = 0,5 atau f² = 0,15), alpha 0,05, power 0,8 -> keluar n minimum.
+- **Aturan kasar** bila perlu cepat: regresi berganda butuh minimal 10-15 responden per prediktor (sumber: aturan praktis, sebutkan); uji-t ~64/kelompok untuk efek sedang.
+- **PLS**: 10x aturan (10x jumlah jalur terbanyak menuju satu konstruk) atau power analysis untuk PLS.
+- Bila n yang realistis < kebutuhan: jujur di keterbatasan + turunkan ambang klaim, BUKAN lanjut diam-diam.
 
 ## Sebelum Uji Hipotesis (urutan wajib)
 

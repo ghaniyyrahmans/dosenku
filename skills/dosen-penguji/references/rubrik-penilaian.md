@@ -22,6 +22,8 @@ Acuan menilai naskah dan jawaban sidang. Skor tiap dimensi 1-4, total 7-28.
 
 ## Pemetaan Verdict Latihan
 
+Ambang di bawah adalah keputusan penelitian (bukan standar baku) — dasarnya: 4 band dipetakan proporsional ke rentang skor (25%, 50%, 75% dari maksimum) agar tiap band mencerminkan penurunan kelayakan yang setara; gunakan konsisten, dan saat menjelaskan verdict sebutkan bahwa ini skala latihan skill ini, bukan skala kampus.
+
 | Total | Verdict | Tindak lanjut |
 |---|---|---|
 | 24-28 | Layak uji, revisi sangat minor | Siap; asah penguasaan angka kunci |
