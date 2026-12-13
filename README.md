@@ -12,13 +12,6 @@ Butuh [Node.js](https://nodejs.org/) 22.20+. Jalankan:
 npx skills add ghaniyyrahmans/dosenku
 ```
 
-Pilih skill dan agent tujuan saat diminta (mendukung Claude Code, Codex, Cursor, OpenCode, dan 70+ lainnya via [skills.sh](https://skills.sh/)). Atau langsung tanpa interaktif:
-
-```bash
-npx skills add ghaniyyrahmans/dosenku --skill dosen-pembimbing -a claude-code
-npx skills add ghaniyyrahmans/dosenku --skill '*' -a claude-code   # semua skill
-```
-
 Verifikasi: buka sesi agent baru, lalu uji dengan *"aku mau dibimbing skripsi"*.
 
 ## Contoh Pemakaian
