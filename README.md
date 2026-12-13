@@ -102,8 +102,8 @@ dosenku/
     |   +-- references/
     |       +-- temu-judul.md              # Dari nol: menemukan kandidat judul
     |       +-- profil-template.md        # Profil persisten mahasiswa
-    |       +-- jalur-rnd.md              # Jalur khusus RnD: Bab 3-4 + uji produk
-    |       +-- jalur-kepustakaan.md      # Jalur hukum/sastra/teks tanpa data lapangan
+    |       +-- jalur-rnd.md              # Jalur RnD: Bab 3-4 + uji produk
+    |       +-- jalur-kepustakaan.md      # Jalur hukum/sastra/teks non-lapangan
     |       +-- tahap-topik.md             # Penyaringan & uji kelayakan topik
     |       +-- tahap-proposal.md          # Proposal & Bab 1
     |       +-- tahap-metodologi.md        # Tinjauan pustaka & metode
