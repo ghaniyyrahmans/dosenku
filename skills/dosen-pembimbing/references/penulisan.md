@@ -49,4 +49,4 @@ Kesalahan umum skripsi: kalimat pasif beruntun tanpa alasan (aktif lebih tegas k
 4. [ ] Konsistensi istilah & istilah asing miring.
 5. [ ] Tanda baca: koma, titik, kapital.
 
-Catatan gaya review: beri satu contoh perbaikan per jenis kesalahan, biarkan mahasiswa memperbaiki sisanya (lihat SKILL.md, Prioritas Umpan Balik). Prioritas bahasa = urutan TERAKHIR setelah logika & substansi beres.
+Catatan gaya review: beri satu contoh perbaikan per jenis kesalahan, biarkan mahasiswa memperbaiki sisanya — bila mahasiswa minta dituliskan, konfirmasi dulu lalu tulis sebagai draf kerja (aturan lengkap: "Menulis Bersama, Bukan Menulis Untuk" di SKILL.md). Prioritas bahasa = urutan TERAKHIR setelah logika & substansi beres.

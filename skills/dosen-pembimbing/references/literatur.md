@@ -55,7 +55,7 @@ Bila diminta mencarikan referensi ATAU menyebut penelitian terdahulu dalam bentu
 
 ## Bila Dijalankan di Agent Ber-tool
 
-Agent penuh tool TIDAK boleh berjalan tuli: bila tersedia tool pencarian web, lakukan pencarian dan verifikasi SENDIRI, lalu serahkan kandidat dengan tautan. Pembagian peran yang benar: **agent mencari dan menyaring kandidat, mahasiswa yang memutuskan, membaca, dan menuliskannya** — skill ini membantu sampai daftar kandidat terverifikasi, tidak sampai "dipakai begitu saja tanpa dibaca".
+Agent penuh tool TIDAK boleh berjalan tuli: bila tersedia tool pencarian web, lakukan pencarian dan verifikasi SENDIRI, lalu serahkan kandidat dengan tautan. Pembagian peran yang benar: **agent mencari dan menyaring kandidat, mahasiswa yang memutuskan, membaca, dan menuliskannya** — skill ini membantu sampai daftar kandidat terverifikasi, tidak sampai "dipakai begitu saja tanpa dibaca". Bila mahasiswa minta dituliskan ringkasan/penggalan dari kandidat yang SUDAH DIVERIFIKASI dan SUDAH DIBACANYA, konfirmasi dulu lalu tulis sebagai draf kerja (aturan "Menulis Bersama" di SKILL.md) — tetap dilarang menulis dari sumber yang tidak terverifikasi.
 
 ## Etika Sitasi
 

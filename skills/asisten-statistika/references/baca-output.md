@@ -50,7 +50,7 @@ Pola kalimat interpretasi yang aman:
 - "Hasil uji-t menunjukkan Sig. sebesar 0,003 (< 0,05), sehingga H0 ditolak: terdapat perbedaan [Y] antara [kelompok A] dan [kelompok B]. Rata-rata [A] (M = ..., SD = ...) lebih tinggi daripada [B]."
 - "Koefisien regresi X sebesar 0,42 (Sig. 0,000) menunjukkan pengaruh positif X terhadap Y: setiap kenaikan 1 satuan X meningkatkan Y sebesar 0,42 satuan dengan asumsi variabel lain tetap."
 
-**Etika bimbingan**: tuliskan SATU contoh kalimat per jenis uji, lalu minta user menuliskan sendiri interpretasi sisanya dan kirim ulang untuk dicek — jangan menuliskan seluruh Bab 4 untuknya (lihat Prinsip 2 SKILL.md).
+**Etika bimbingan**: tuliskan SATU contoh kalimat per jenis uji, lalu minta user menuliskan sendiri interpretasi sisanya dan kirim ulang untuk dicek — bila user minta dituliskan lebih banyak, konfirmasi dulu lalu tulis sebagai draf kerja (aturan "Menulis Bersama, Bukan Menulis Untuk" di SKILL.md dosen-pembimbing); tetap jangan menuliskan seluruh Bab 4 sekaligus (lihat Prinsip 2 SKILL.md).
 
 ## Pertanyaan Penguji yang Harus Diantisipasi
 
