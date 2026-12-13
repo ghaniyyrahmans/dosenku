@@ -19,7 +19,7 @@ Acuan memetakan desain riset -> uji yang sah. Aturan emas: tanyakan skala data d
 | Hubungan 2 variabel metrik | korelasi Pearson | korelasi Spearman |
 | Prediksi (1 prediktor) | regresi linier sederhana | — |
 | Prediksi (2+ prediktor) | regresi linier berganda | regresi ordinal/logistik (sesuai skala Y) |
-| Efek variabel laten/persepsi | SEM-PLS (SmartPLS) | — |
+| Efek variabel laten/persepsi | SEM-PLS (SmartPLS) atau CB-SEM (AMOS) | — |
 | Uji beda skor rata-rata 1 sampel vs standar | uji-t satu sampel | uji tanda/Wilcoxon |
 | Uji proporsi terhadap nilai standar | z-test proporsi 1 sampel | uji binomial |
 | Bandingkan proporsi 2 kelompok | z-test proporsi 2 sampel | chi-square (2x2) / uji Fisher bila sel kecil |
@@ -56,10 +56,64 @@ Interpretasi yang jujur: efek kecil pada sampel besar bisa signifikan tapi prakt
 
 Ukuran sampel sebaiknya DIHITUNG sebelum pengumpulan data, bukan asal "100 responden":
 
-- **Cara paling praktis untuk skripsi**: pakai G*Power / software kalkulasi online — input: efek yang diharapkan (biasanya medium, d = 0,5 atau f² = 0,15), alpha 0,05, power 0,8 -> keluar n minimum.
+- **Cara paling praktis untuk skripsi**: pakai G*Power / software kalkulasi online — input: efek yang diharapkan (biasanya medium, d = 0,5 atau f2 = 0,15), alpha 0,05, power 0,8 -> keluar n minimum.
 - **Aturan kasar** bila perlu cepat: regresi berganda butuh minimal 10-15 responden per prediktor (sumber: aturan praktis, sebutkan); uji-t ~64/kelompok untuk efek sedang.
 - **PLS**: 10x aturan (10x jumlah jalur terbanyak menuju satu konstruk) atau power analysis untuk PLS.
 - Bila n yang realistis < kebutuhan: jujur di keterbatasan + turunkan ambang klaim, BUKAN lanjut diam-diam.
+
+## Mediasi & Moderasi (SEM-PLS)
+
+Judul seperti "Pengaruh Kepuasan Kerja dan Motivasi terhadap Kinerja dengan Kepuasan sebagai Variabel Mediasi" memakai dua logika berbeda — banyak mahasiswa (dan sebagian jurnal) mencampurnya. Bedakan dulu dengan pertanyaan sederhana: "variabelnya melewatkan pengaruh, atau mengubah kekuatan pengaruh?"
+
+| Konsep | Pertanyaan yang dijawab | Gambar di kerangka | Uji inti |
+|---|---|---|---|
+| **Mediasi** | APAKAH X mempengaruhi Y MELALUI M? (M = perantara/mekanisme) | X -> M -> Y (M di jalur antara) | efek tidak langsung: a x b |
+| **Moderasi** | KAPAN/UNTUK SIAPA pengaruh X->Y menguat/melemah? (M = pengubah kekuatan) | M memanah jalur X -> Y | efek interaksi: X*M |
+
+### Mediasi (efek tidak langsung)
+
+1. **Modelkan di SEM-PLS**: jalur X -> M (koefisien a) dan M -> Y (koefisien b); efek tidak langsung = a x b; efek langsung X -> Y = c'.
+2. **Uji signifikansi dengan BOOTSTRAP** (di SmartPLS: bootstrapping, 5000 subsampel adalah pilihan lazim) — jangan menilai mediasi dari p-value jalur a dan b terpisah saja.
+3. **Baca hasilnya**:
+   - a x b signifikan + c' TIDAK signifikan -> **mediasi penuh** (pengaruh X ke Y sepenuhnya lewat M).
+   - a x b signifikan + c' juga signifikan -> **mediasi parsial**.
+   - a x b tidak signifikan -> tidak ada bukti mediasi (lihat `hasil-tidak-signifikan.md` — ini hasil, bukan kegagalan).
+4. **Uji Sobel / VAF**: sebagian template masih meminta Sobel test atau VAF (variance accounted for; VAF >= 80% sering disebut ambang mediasi penuh, 20-80% parsial). Sobel/VAF lebih tua dan lebih konservatif dari bootstrap; pakai bila template kampus/dosen mewajibkan, tapi utamakan bootstrap sebagai bukti utama dan sebut keduanya bila ada.
+5. **Sampel**: mediasi butuh sampel yang memadai — aturan 10x di bagian Power tetap berlaku; model jalur banyak + n kecil = estimasi rapuh.
+
+### Moderasi (efek interaksi)
+
+1. **Bentuk interaksi** di SmartPLS (indikator produk dua tahap / two-stage); variabel moderator biasanya perlu distandarkan agar koefisien terbaca.
+2. **Uji signifikannya** lewat bootstrap juga — jalur interaksi X*M yang signifikan = moderasi ada.
+3. **Arah koefisien interaksi**: positif = moderator memperkuat pengaruh X->Y; negatif = melemahkan. Sederhanakan kalimatnya untuk Bab 4: "hubungan X dan Y lebih kuat pada [kelompok/kondisi] dibanding [yang lain]".
+4. **Jangan sebut moderasi "mediasi"** (atau sebaliknya) — ini kesalahan terminologi yang paling sering ditegur penguji di judul model ber-mediasi/ber-moderasi.
+
+Catatan: model bisa punya keduanya sekaligus (mediated moderation / moderated mediation) — bila mahasiswa membawanya, pastikan dia bisa menjelaskan dengan gambar kerangka dan satu kalimat per jalur sebelum masuk analisis.
+
+## N-gain / Hake (pre-post: PTK, eksperimen pembelajaran, bimbingan)
+
+Skripsi yang mengukur PENINGKATAN (skor sebelum vs sesudah tindakan) — PTK, eksperimen model pembelajaran, media — lazim dilaporkan dengan gain. Angkanya dihitung dari rata-rata skor pre dan post tiap kelompok/siklus:
+
+| Rumus | Kapan dipakai |
+|---|---|
+| Gain = skor post - skor pre | selalu dihitung dulu (gain mentah) |
+| N-gain = (post - pre) / (skor maks - pre) | gain ternormalisasi — standar yang diminta penguji |
+| Hake = N-gain yang sama (rumus identik) | istilah fisika pendidikan; sama persis dengan N-gain |
+
+Interpretasi kategori Hake/N-gain (Hake, 1998 — lazim dipakai di jurnal pendidikan Indonesia):
+
+| N-gain / Hake | Kategori |
+|---|---|
+| g >= 0,7 | tinggi |
+| 0,3 <= g < 0,7 | sedang |
+| g < 0,3 | rendah |
+
+Cara membimbing yang empatik dan jujur:
+
+- N-gain RENDAH bukan skripsi gagal — di PTK justru bahan refleksi siklus berikutnya; di eksperimen tetap hasil yang dilaporkan apa adanya. Lihat `hasil-tidak-signifikan.md` untuk cara memaknainya tanpa p-hacking.
+- N-gain bisa negatif (post < pre) — jangan disembunyikan; laporkan dan jelaskan kemungkinan penyebabnya (instrumen, kejenuhan, durasi tindakan).
+- N-gain tidak menggantikan uji beda: bila ada kelompok kontrol/kelas pembanding, uji beda gain antar kelompok (uji-t independen / Mann-Whitney) tetap diperlukan untuk klaim "lebih efektif dari". N-gain per kelompok cukup untuk klaim "meningkat dengan kategori X".
+- Tambahkan juga uji beda pre-post satu kelompok (paired/uji Wilcoxon) bila ingin membuktikan "meningkat signifikan" — deskriptif + N-gain saja belum uji hipotesis.
 
 ## Data Sekunder & Ekonometrika (ekonomi, akuntansi, demografi)
 

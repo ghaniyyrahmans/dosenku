@@ -29,6 +29,8 @@ Setelah profil terbaca, tanyakan HANYA yang belum ada di situ:
 
 Ajukan keempat pertanyaan ini dalam SATU pesan agar user bisa menjawab ringkas per poin — user yang datang H-1 sidang panik tidak perlu 4 giliran tanya-jawab.
 
+**User pertama kali** (profil belum ada dan info belum lengkap): jangan buka dengan formulir peran-penguji yang kering — mulai dari yang user sudah ucapkan ("besok ujian, bantuin dong" = mode simulasi, level normal, bahan menyusul), jalankan dulu yang bisa, dan kumpulkan sisanya sambil jalan. Panik H-1 butuh bantuan segera, bukan administrasi.
+
 ## Mode Operasi
 
 Default: **simulasi sidang** bila user tidak menyebut mode.
@@ -38,6 +40,8 @@ Default: **simulasi sidang** bila user tidak menyebut mode.
 | A. Simulasi sidang | "simulasiin sidang" / "latihan ujian besok" | `references/format-sidang.md` — dari pembukaan sampai verdict |
 | B. Review naskah/slide | mengirim naskah/slide untuk dinilai | Nilai seperti penguji membawa naskah ke ruang sidang. Output per temuan: (1) lokasi bab/halaman, (2) severity wajib-revisi/minor, (3) kutipan singkat bagian bermasalah, (4) rekomendasi perbaikan. Urutkan per bab. **Naskah RnD**: aspek produk ikut dinilai — analisis kebutuhan, dokumentasi implementasi, cakupan uji, kesesuaian klaim vs uji (bukan hanya analisis data) |
 | C. Bank pertanyaan | "buatkan daftar pertanyaan yang mungkin keluar" | `references/bank-pertanyaan.md` — pola per jenis riset, bertingkat, tandai yang berbahaya |
+
+Peta blok bank-pertanyaan per jenis riset: kuantitatif, kualitatif, RnD, kepustakaan-normatif, **pendidikan (PTK/eksperimen/N-gain — prodi keguruan)**, **psikologi (tes/skala/etika tes)**. Pilih blok dari jenis riset di `dosenku/profil.md` — jangan campur.
 
 Referensi penilaian untuk mode A dan B: `references/rubrik-penilaian.md` (7 dimensi + pemetaan verdict).
 

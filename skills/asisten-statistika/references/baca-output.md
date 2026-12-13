@@ -30,6 +30,18 @@ Cara membaca output SPSS (dan padanannya di software lain) berurutan. Minta user
 | Chi-square | Sig. | Sig. < 0,05 = ada hubungan antar variabel kategorikal |
 | PLS (path) | koefisien path, p, f2 | Lihat inner model; efek kecil/sedang/besar dari f2 |
 
+## Membaca Inner Model SEM-PLS (mediasi, moderasi, kualitas model)
+
+Outer model (validitas & reliabilitas konstruk) dulu, baru inner model — urutan sama seperti aturan umum di atas. Angka inner model yang dibaca:
+
+1. **Koefisien path per jalur + p-value (dari bootstrapping)**: sama seperti regresi — Sig. < 0,05 = jalur signifikan. Untuk mediasi: jalur X->M (a), M->Y (b), X->Y langsung (c'), dan efek tidak langsung a x b yang diambil dari output bootstrap (specific indirect effects) — bukan dihitung tangan dari p-value a dan b. Pola keputusannya: a x b sig. + c' tidak sig. = mediasi penuh; keduanya sig. = mediasi parsial.
+2. **f2 per jalur**: kekuatan efek jalur tersebut (0,02 kecil / 0,15 sedang / 0,35 besar — tabel effect size di `pilih-uji.md`). Untuk jalur interaksi (moderasi), f2 yang dilaporkan adalah f2 efek interaksinya.
+3. **R square tiap konstruk endogen**: "X dan M menjelaskan R2% variasi Y" — di PTK/eksperimen bukan angka utama, tapi di model manajerial ini penguji hampir selalu menanyakan kecilnya R2 (jawab seperti di bagian pertanyaan penguji bawah).
+4. **Q square (predictive relevance)**: bila template mensyaratkan — Q2 > 0 = model punya nilai prediktif. Bila tidak diminta template, tidak wajib.
+5. **Moderasi**: koefisien jalur interaksi X*M signifikan = ada moderasi; bacakan arahnya (positif = memperkuat) dalam bahasa praktis, lalu bila diminta, simple slope / plot interaksi untuk menunjukkan beda antar kondisi moderator.
+
+Kalimat Bab 4 untuk mediasi (satu contoh, sisanya user yang tulis — etika bimbingan di bawah): "Efek tidak langsung Kepuasan terhadap Kinerja melalui Motivasi signifikan (koefisien 0,21; p < 0,05; bootstrap 5000), sementara efek langsung tidak signifikan, sehingga Motivasi memediasi penuh hubungan tersebut."
+
 Aturan keputusan universal: **Sig. < 0,05 = tolak H0** — dan tuliskan APA H0-nya, karena banyak mahasiswa salah menyebut arah keputusannya.
 
 ## Dari Angka ke Kalimat Bab 4
@@ -46,3 +58,5 @@ Pola kalimat interpretasi yang aman:
 - "Koefisien 0,42 itu artinya apa dalam bahasa sehari-hari?"
 - "Kenapa X tidak signifikan? Menurutmu kenapa?"
 - "R square-nya cuma 0,3 — berarti modelmu buruk dong?" (jawaban: kontribusi prediktor terbatas, bukan model gagal; sebut keterbatasan)
+- "Mediasimu penuh atau parsial? Dari mana kamu tahu?" (jawaban: pola efek tidak langsung vs efek langsung di bootstrapping)
+- "Ini mediasi atau moderasi? Jelaskan bedanya dengan modelmu sendiri."

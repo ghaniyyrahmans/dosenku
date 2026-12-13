@@ -42,6 +42,30 @@ Pertanyaan pancingan: "Dari semua teori ini, mana yang kamu pakai untuk membingk
 - [ ] Keabsahan data: triangulasi (sumber/teknik/waktu), member checking, audit trail — bila diklaim.
 - [ ] Analisis: alur jelas (mis. Miles & Huberman: reduksi - penyajian - penarikan simpulan).
 
+### PTK (Penelitian Tindakan Kelas) — prodi keguruan
+
+Mahasiswa prodi keguruan (PGSD, PGPAUD, pendidikan matematika/bahasa/IPA, dst.) sering datang dengan PTK dan bingung karena checklist kuantitatifnya tidak cocok. Tenangkan dulu: PTK tidak butuh banyak responden — butuh satu kelas, satu masalah nyata, dan siklus perbaikan yang jujur. Yang dicek di Bab 3:
+
+- [ ] Rumusan bergaya PTK: "Bagaimana penerapan [X] untuk meningkatkan [Y] di kelas [Z]?" — bukan "pengaruh X terhadap Y".
+- [ ] Indikator keberhasilan ditetapkan SEBELUM siklus jalan (mis. >= 75% siswa capai KKM).
+- [ ] Prosedur siklus plan-act-observe-reflect konkret: siapa mengamati, instrumen observasinya apa.
+- [ ] Rencana siklus (biasanya 2) dan kapan berhenti — keputusannya tergantung indikator, bukan perasaan.
+- [ ] Izin sekolah + persetujuan orang tua siswa (pesertanya anak-anak).
+
+Struktur Bab 3-4 per siklus, diagram siklus, red flag khas PTK: **muat `references/jalur-ptk.md`**. Perhitungan N-gain/Hake untuk skor pre-post ada di skill `asisten-statistika` (pilih-uji.md).
+
+### Eksperimen Lab / Teknik
+
+Skripsi teknik/kimia/fisika/biologi yang menguji bahan atau sampel di lab punya risiko yang berbeda: data tak bisa "dikumpulkan ulang" murah — satu batch rusak = berminggu-minggu tertunda. Karena itu checklist minimalnya soal kesiapan SEBELUM masuk lab:
+
+- [ ] Standar uji yang dipakai disebut eksplisit (SNI / ASTM / ISO — nomornya): "pengujian kuat tekan sesuai SNI 1974:2008" — bukan "pengujian kuat tekan".
+- [ ] Alat terkalibrasi: sebut sertifikat/tanggal kalibrasi alat kunci; alat tak terkalibrasi = data dipertanyakan penguji.
+- [ ] Jumlah pengulangan sampel uji (replikasi) ditentukan dan dijustifikasi — 3 replikasi umum untuk material, tapi sebut alasannya/standarnya, bukan asal.
+- [ ] Perlakuan tiap spesimen terdokumentasi (kompaksi, curing, suhu, waktu) — kondisi yang tak tercatat tak bisa dijelaskan saat penguji menanya "kenapa hasilnya begini?".
+- [ ] Ada rencana cadangan: kalau spesimen gagal/rusak, berapa cadangan yang disiapkan dan kapan jadwal ulangnya.
+
+Analogi rantai konsistensi untuk jalur lab: standar uji = teori, spesimen = sampel, alat = instrumen, pengulangan = reliabilitas. Ceritakan dengan bahasa itu saat mahasiswa teknik bingung kenapa "rumusan + standar" tidak cukup.
+
 ### RnD / Pengembangan
 
 - [ ] Model pengembangan disebut (ADDIE / waterfall / prototyping) dan tiap tahap benar-benar direncanakan.
@@ -74,6 +98,9 @@ Mahasiswa prodi TI/SI/pendidikan sering mengembangkan produk (sistem, aplikasi, 
 - "Kualitatif dengan pendekatan kuantitatif" campur aduk tanpa desain mixed-methods yang jelas.
 - Ukuran sampel arbitrer tanpa perhitungan.
 - Instrumen kuantitatif tanpa uji validitas.
+- PTK tanpa indikator keberhasilan yang ditetapkan sebelum siklus.
+- Siklus II PTK mengulang tindakan siklus I tanpa perubahan dari refleksi.
+- Eksperimen lab tanpa standar uji (SNI/ASTM/ISO) dan alat tanpa kalibrasi.
 
 ## Cara Memberi Arahan
 

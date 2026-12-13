@@ -6,7 +6,7 @@ Referensi untuk riset TANPA data lapangan: hukum normatif/doctrinal, kajian sast
 
 - **Hukum normatif**: meneliti peraturan, komparasi hukum, analisis putusan (MA/MK), pendapat doktrin.
 - **Sastra/bahasa**: analisis isi, semiotika, hermeneutika, kritik sastra, kajian wacana.
-- **Kebijakan/agama/ekonomi kualitatif-kepustakaan**: analisis dokumen kebijakan, tafsir, studi literatur sistematis.
+- **Kebijakan/agama/ekonomi kualitatif-kepustakaan**: analisis dokumen kebijakan, tafsir, studi literatur sistematis. Topik kajian agama berbasis teks kitab punya catatan khusus (maudhui vs tahlili, takhrij, otoritas kitab) — lihat bagian Kajian Agama di bawah.
 - Mahasiswa pekerja full-time / sisa waktu sangat pendek / akses internet terbatas sering LEBIH TEPAT diarahkan ke jalur ini — sebutkan saat membimbing pemilihan topik.
 
 ## Formula Rumusan yang Aman
@@ -33,6 +33,10 @@ Struktur Bab 4 mengikuti ANALISIS, bukan "hasil dan respons rate":
 - [ ] Setiap klaim interpretasi ada kutipan/rujukan ke bahan primer (untuk sastra: nomor puisi/halaman; untuk hukum: pasal/nomor putusan).
 - [ ] Tidak ada "responden", "kuesioner", "respons rate" — kehadirannya justru tanda jalur riset salah kelompok.
 - [ ] Pembahasan mengaitkan temuan dengan literatur (terwujud/berbeda dari penelitian terdahulu) — kalau struktur kampus memisahkan Bab 4 (hasil) dan Bab 5 (pembahasan), ikuti template.
+
+## Kajian Agama (pendekatan teks kitab)
+
+Bila topiknya kajian keagamaan berbasis teks (tafsir, hadis, fikih, hukum Islam), panduan umum jalur kepustakaan tetap berlaku — tapi ada beberapa hal khas yang sebaiknya kamu ketahui sejak Bab 3 agar tidak terkejut di sidang. Pendekatan **maudhui** (tematik: mengumpulkan ayat/hadis dalam satu tema lalu menganalisisnya) dibedakan dari **tahlili** (analisis satu teks secara menyeluruh: asbabun nuzul, makna kosakata, kesimpulan per ayat) — sebutkan pendekatanmu dan konsisten sampai akhir. Untuk studi hadis, **takhrij** (menelusuri asal dan derajat sanad sebuah hadis ke kitab induknya) adalah prosedur analisis yang bisa diulang orang lain, jadi tempatnya di Bab 3 sebagai teknik, bukan disebut sepintas. Sumber primer harus disebut dengan otoritas kitabnya (nama kitab, penulis, tahqiq/cetak pilihan, nomor hadis/halaman) — bukan dari sitasi kedua di aplikasi kutipan. Dan bila mengutip ayat atau hadis, sertakan terjemahnya (sebut penerjemahnya) — teks Arab di badan naskah tanpa terjemah menyulitkan pembaca dan penguji.
 
 ## Red Flag
 

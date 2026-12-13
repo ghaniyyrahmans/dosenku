@@ -34,13 +34,21 @@ Verifikasi: buka sesi agent baru, lalu uji dengan *"aku mau dibimbing skripsi"*.
 
 # Asisten statistika
 > Dataku Likert 1-5, n=80, mau bandingin 2 kelompok — pakai uji apa?
+> Judulku "Pengaruh KE dan Motivasi terhadap Kinerja dengan Kepuasan
+  sebagai Mediasi" — ini mediasi atau moderasi? Gimana cara ujinya di PLS?
+> Skripsiku PTK. N-gain siklus II 0,42 — artinya apa, kategori apa?
 > Ini output SPSS-ku. Hipotesisnya ditolak atau diterima, artinya apa?
 > Hasil regresiku gak signifikan... berarti skripsiku gagal?
 
 # Penguji
 > Simulasiin sidang skripsiku. Judulnya: "...". Ini abstrak dan slide-ku.
 > Level keras dong, besok ujian sama penguji galak.
+> Skripsiku PTK, dua siklus — buatin daftar pertanyaan yang mungkin keluar.
 > Buatin daftar pertanyaan yang mungkin keluar saat sidang besok.
+
+# Pembimbing — naskah ditolak layak
+> Naskahku udah jadi, tapi ujian kemarin dinyatakan belum layak. Aku
+  putus asa. Hasil verdict simulasi penguji bilang metodeku yang lemah.
 ```
 
 Contoh sesi lanjutan — konteks tersambung lewat catatan, tanpa bertanya ulang dari nol:
@@ -68,9 +76,10 @@ Dosen pembimbing yang mendampingi bertahap dengan catatan progres yang tersimpan
 | Topik terlintas tapi ragu | Uji 5 kriteria kelayakan, corong pengetajaman topik |
 | Bab 1 / proposal | Corong latar belakang (fenomena -> gap), formula rumusan masalah, checklist review |
 | Bab 2 (tinjauan pustaka) | Strategi cari jurnal (Scholar, SINTA, Garuda), filter jurnal predator, matriks penelitian terdahulu, sintesis antologi -> bab yang benar, aturan anti-halusinasi sitasi |
-| Bab 3 (metodologi) | Rantai konsistensi rumusan -> analisis, checklist per jenis riset, mixed-methods, etika penelitian (informed consent, izin, komite etik kesehatan), instrumen baku vs susunan sendiri, jalur khusus RnD (analisis kebutuhan -> desain -> implementasi -> uji), jalur kepustakaan-normatif (hukum, sastra, teks) |
+| Bab 3 (metodologi) | Rantai konsistensi rumusan -> analisis, checklist per jenis riset (kuantitatif, kualitatif, **PTK**, **eksperimen lab**, RnD, kepustakaan, mixed-methods), etika penelitian (informed consent, izin, komite etik kesehatan, **kepemilikan data riset tim/dosen**), instrumen baku vs susunan sendiri, jalur khusus RnD (analisis kebutuhan -> desain -> implementasi -> uji), jalur **PTK** (siklus plan-act-observe-reflect), jalur kepustakaan-normatif (hukum, sastra, teks) |
 | Turun lapangan | Pilot test, restrategi bila data sulit, jalur data sekunder (BPS, laporan keuangan, dataset), garis besar analisis |
 | Revisi dosen | Urai catatan samar jadi tugas konkret, triage severity, verifikasi pemahaman sebelum mengerjakan (anti revisi berulang) |
+| Naskah ditolak layak | Rute pulih dari verdict penguji: dimensi rubrik terlemah -> tahap yang lemah, satu prioritas per sesi |
 | Menulis | Tatabahasa PUEBI, kalimat efektif — **template kampus selalu menang** |
 | Bab 5 & pra-ujian | Simpulan-saran yang benar, checklist pra-ujian, 3 paket persiapan sidang |
 
@@ -83,7 +92,9 @@ Memastikan mahasiswa paham setiap angka yang dia tulis di Bab 4 dan bisa mempert
 | Kebutuhan | Yang dibantu |
 |---|---|
 | "Uji apa yang cocok?" | Peta keputusan desain riset -> uji yang sah, urutan wajib: validitas -> reliabilitas -> asumsi -> hipotesis |
-| "Output SPSS-ku artinya apa?" | Cara baca output SPSS/SmartPLS berurutan, pola kalimat interpretasi Bab 4 |
+| "Mediasi/moderasi?" | Beda mediasi vs moderasi, efek tidak langsung SEM-PLS + bootstrapping, Sobel/VAF, efek interaksi |
+| "N-gain itu apa?" | Rumus N-gain/Hake + interpretasi kategori rendah/sedang/tinggi untuk PTK & eksperimen pembelajaran |
+| "Output SPSS-ku artinya apa?" | Cara baca output SPSS/SmartPLS berurutan (termasuk inner model PLS), pola kalimat interpretasi Bab 4 |
 | "Hipotesisku tidak terbukti" | Checklist kesalahan teknis dulu, lalu memaknai hasil tidak signifikan dengan jujur — tanpa p-hacking |
 
 Batas etis: bukan jasa olah data — mahasiswa yang menjalankan analisisnya sendiri; skill ini mengajari sampai paham. Menolak tegas: manipulasi data, buang outlier tanpa alasan, HARKing.
@@ -102,7 +113,8 @@ dosenku/
     |   +-- references/
     |       +-- temu-judul.md              # Dari nol: menemukan kandidat judul
     |       +-- profil-template.md        # Profil persisten mahasiswa
-    |       +-- jalur-rnd.md              # Jalur RnD: Bab 3-4 + uji produk
+    |       +-- jalur-rnd.md            # Jalur RnD: Bab 3-4 + uji produk
+    |       +-- jalur-ptk.md        # Jalur PTK: siklus plan-act-observe-reflect
     |       +-- jalur-kepustakaan.md      # Jalur hukum/sastra/teks non-lapangan
     |       +-- tahap-topik.md             # Penyaringan & uji kelayakan topik
     |       +-- tahap-proposal.md          # Proposal & Bab 1

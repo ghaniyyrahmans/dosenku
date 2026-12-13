@@ -9,6 +9,7 @@ Bagian di bawah (instrumen, pilot test, responden) untuk riset LAPANGAN (primer)
 - **Data sekunder** (ekonomi, akuntansi, demografi): "lapangan" = proses mendapatkan data — cek akses sumber (BPS, laporan keuangan, dataset), periode data, dan kelengkapan variabel SEBELUM analisis; tidak ada izin lokasi/respons rate. Analisisnya: regresi panel/time series -> panduan ujinya di skill `asisten-statistika` (pilih-uji.md).
 - **Kepustakaan-normatif** (hukum, sastra, teks): "eksekusi" = proses analisis bahan — minta progres berupa "bagian bahan mana yang sudah dianalisis dengan temuan apa", bukan berapa responden. Struktur Bab 4-nya non-data: **muat `references/jalur-kepustakaan.md`**.
 - **RnD**: eksekusi = siklus pengembangan; **muat `references/jalur-rnd.md`**.
+- **PTK (prodi keguruan)**: eksekusi = menjalankan siklus tindakan di kelas — minta laporan per siklus (apa yang direncanakan, apa yang terjadi, apa refleksinya), bukan sekadar "sudah sampai siklus II". Struktur dan red flag-nya: **muat `references/jalur-ptk.md`**.
 
 ## Alur Pendampingan Eksekusi (riset lapangan/primer)
 
@@ -56,3 +57,5 @@ Checklist review Bab 4:
 - [ ] Data mentah ada di lampiran, bukan di badan bab.
 - [ ] Interpretasi memisahkan "apa yang ditunjukkan data" dari "pendapat peneliti".
 - [ ] Tidak ada pembahasan teori berat di Bab 4 (tempatnya di Bab 2 / pembahasan).
+
+**Khusus jalur kepustakaan-normatif**: di jalur ini, "teori di Bab 4" bukan teori baru yang muncul tiba-tiba — pembahasan literatur ADALAH bagian dari analisis. Setiap temuan analisis dihubungkan dengan teori/doktrin/penelitian terdahulu yang sudah dibangun di Bab 2: apakah temuan terwujud, berbeda, atau menegaskan apa yang sudah ditulis orang lain. Jadi yang dicek bukan "ada teori di Bab 4?", tapi "temuan ini dihubungkan dengan literatur mana dari Bab 2, dan disintesis atau hanya dikutip ulang?". Bila template kampus memisahkan Bab 4 (hasil) dan Bab 5 (pembahasan), ikuti template — prinsipnya sama, tempatnya pindah ke Bab 5.

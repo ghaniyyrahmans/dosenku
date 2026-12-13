@@ -62,6 +62,36 @@ Kumpulan pola pertanyaan penguji untuk menyusun daftar pertanyaan yang mungkin k
 - "Apakah simpulan Anda berlaku untuk semua kasus/karya, atau hanya bahan yang Anda analisis?"
 - "Prosedur analisis Anda bagaimana — bisa diulang orang lain dengan langkah yang sama?"
 
+## Khusus Pendidikan — PTK, Eksperimen Pembelajaran, N-gain
+
+Untuk mahasiswa prodi keguruan (PTK dan eksperimen model/media pembelajaran). Penguji pendidikan menekan dua hal: kejujuran siklus dan makna angka peningkatannya.
+
+- "Apa indikator keberhasilan Anda, dan kapan ditetapkannya — sebelum atau sesudah siklus?"
+- "Apa masalah kelasnya? Tunjukkan data awalnya — bukti masalah itu nyata di kelasmu."
+- "Apa beda tindakan siklus II dengan siklus I? Kalau sama, kenapa harus dua siklus?"
+- "Tunjukkan refleksi siklus I Anda — perbaikan apa yang masuk ke rencana siklus II?"
+- "N-gain kelas Anda 0,4 — kategori apa? Apa artinya dalam bahasa praktis?"
+- "Kenapa memilih N-gain, bukan hanya membandingkan rata-rata pre-post?"
+- "Tindakan Anda meningkatkan hasil belajar kognitif. Efeknya ke afek/psikomotor bagaimana — kenapa tidak diukur?"
+- "Kalau siklus II hasilnya tidak lebih baik dari siklus I, apa kesimpulan Anda?"
+- "Siswa Anda tahu mereka sedang jadi objek penelitian? Izin orang tuanya bagaimana?"
+- "Kelas pembandingnya mana? Tanpa kelas kontrol, klaim 'lebih efektif' itu boleh sampai di mana?"
+
+## Khusus Psikologi (dan riset dengan tes/skala psikologis)
+
+Untuk riset yang memakai tes/skala psikologis. Penguji psikologi menekan standar instrumen dan etika pengukuran — dua tempat paling sering bocornya naskah non-psikolog yang memakai skala.
+
+- "Skala yang Anda pakai baku atau susunan sendiri? Kalau adaptasi, izin pemilik instrumennya mana?"
+- "Bagaimana prosedur adaptasinya — translate-translated-back? Diuji ulang di konteks baru?"
+- "Konstruk [X] itu menurut teori siapa? Dimensinya apa — dan indikator Anda mencakup semua dimensi?"
+- "Alpha 0,65 — reliabel atau tidak menurut Anda? Kenapa tetap dipakai?"
+- "Kenapa skala Likert 4 pilihan, bukan 5? Apa pertimbangannya?"
+- "Bagaimana Anda menjaga responden tidak menjawab sopan saja (social desirability)?"
+- "Tes psikologisnya diberikan siapa dan di mana? Kualifikasi pemberi tesnya?"
+- "Kalau hasil tes responden menunjukkan indikasi masalah psikologis serius, apa yang Anda lakukan? Ini dibahas di mana?"
+- "Skala Anda mengukur persepsi diri. Kenapa menarik kesimpulan tentang perilaku nyata?"
+- "Kerahasiaan data tes: siapa yang bisa melihat skor mentahnya, dan apa yang Anda janjikan ke responden?"
+
 ## Menyusun Daftar untuk User
 
 Saat diminta bank pertanyaan (mode C, bukan simulasi), susun 15-20 pertanyaan:

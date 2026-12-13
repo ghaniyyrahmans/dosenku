@@ -60,9 +60,24 @@ Metrik yang lazim dan terstandar:
 
 Laporan di Bab 4: kriteria uji -> pelaksana -> hasil per kriteria (tabel) -> interpretasi -> masukan yang menjadi bahan revisi produk.
 
+## Produk Desain Non-Software: Skema Ujinya Berbeda
+
+Skema di atas (SUS, ISO 25010, UAT, black-box) mengasumsikan produknya PERANGKAT LUNAK — ada antarmuka yang bisa dicoba dan fungsi yang bisa diuji. Produk desain non-software butuh skema lain:
+
+| Produk | Skema uji yang cocok | Catatan |
+|---|---|---|
+| Media ajar, poster, buku, komik, modul | Expert review (ahli materi + ahli media + praktisi) | instrumen penilaian per aspek: isi, bahasa, desain, kepraktisan |
+| Produk desain produk/industri (prototipe fisik) | Expert review + uji preferensi calon pengguna | uji preferensi: responden memilih/menilai alternatif desain |
+| Antarmuka/aplikasi (software) | Black-box + UAT + usability (SUS/ISO 25010) | skema di bagian atas tetap berlaku |
+
+- **Expert review**: dari berapa ahli (umumnya 2-3), dengan kriteria keahlian yang disebut di Bab 3, dan instrumen penilaian per aspek — bukan sekadar "para ahli menyatakan layak".
+- **Uji preferensi**: responden target menilai/memilih di antara alternatif desain (skala preferensi atau ranking); laporkan distribusi pilihan + alasannya (bisa kualitatif ringan).
+- Kesalahan yang sering muncul di naskah desain: menyalin "SUS score 78" padahal produknya buku — penguji siap menanyakan "SUS itu mengukur apa di produkmu?". Jangan memakai metrik software untuk produk non-software hanya karena teman satu angkatan memakainya.
+
 **Artefak desain yang lazim dilampirkan** (bila produk perangkat lunak): use case/diagram aktivitas, ERD/skema database, arsitektur/screenshot antarmuka — tempatnya Bab 3 (rancangan) dan Bab 4 (implementasi), bukan lampiran sembunyi.
 
 ## Red Flag (lanjutan)
 
 - Klaim "mudah digunakan" tanpa usability testing, atau "layak" tanpa jumlah/persentase yang jelas.
 - Semua aspek dinilai sempurna oleh expert — menimbulkan dugaan formality.
+- Metrik software (SUS, ISO 25010) dipakai untuk produk non-software (media ajar, desain fisik) — pakai expert review / uji preferensi sesuai tabel di atas.

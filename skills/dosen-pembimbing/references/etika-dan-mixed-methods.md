@@ -15,6 +15,17 @@ WAJIB disinggung setiap kali data melibatkan manusia (responden, informan, peser
 
 Cara membimbing: jangan hanya "jangan lupa consent" — minta mahasiswa menunjukkan DOKUMENNYA (contoh lembar persetujuan, surat izin) dan periksa isinya: tujuan jelas, volunter, kontak peneliti.
 
+## Kepemilikan Data Riset Tim / Dosen
+
+Sering terjadi: mahasiswa memakai data riset tim, data lab, atau data dosen pembimbing — lalu terjebak masalah kepemilikan di akhir. Aturannya jelas dan membantu kalau disepakati SEJAK AWAL, jadi singgung ini sejak tahap metodologi, bukan saat naskah hampir terbit:
+
+1. **Kesepakatan kontribusi tertulis sejak awal**: siapa yang dapat apa — akses data, peran penulisan, urutan penulis, siapa yang boleh mempublikasi. Lisan tidak cukup; ingatan orang berbeda saat hasilnya mulai dinikmati.
+2. **Izin SEBELUM mengolah data orang lain**: data riset tim/dosen bukan milik siapa yang kebetulan pegawai filenya. Mengolah, menganalisis, atau menyertakan data orang lain tanpa izin jelas = pelanggaran integritas yang sama beratnya dengan plagiarisme.
+3. **Pengakuan kontribusi**: bila data/kode/gagasan berasal dari orang lain, sebut di ucapan terima kasih atau sebagai co-author sesuai kesepakatan dan aturan kampus — bukan diam-diam.
+4. **Data sensitif milik lab/proyek dosen** (data pasien, data komersial, kontrak): cek apakah ada perjanjian kerahasiaan (NDA/MOU) yang membatasi publikasi — tanyakan ke pemilik data sebelum naskah disusun, jangan sesudah.
+
+Cara membimbing: tanyakan "datamu dari mana dan siapa yang punya akses kepadanya?" di awal — satu pertanyaan yang menyelamatkan berbulan-bulan kerja dari sengketa di akhir.
+
 ## Instrumen Baku vs Menyusun Sendiri
 
 Kesehatan, psikologi, dan pendidikan sering punya INSTRUMEN BAKU yang sudah tervalidasi — pakai itu bila ada, jangan menyusun sendiri tanpa alasan:

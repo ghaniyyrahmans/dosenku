@@ -1,19 +1,19 @@
 {
   "skills": {
     "asisten-statistika": {
-      "computedHash": "80948c9f5175ec7661730a41144c2a161208c2cc6232560e4b9c03133d7177d6",
+      "computedHash": "80b92703f979ac882e636e1712eba5ac72a01107c58bacbf4be4973cec22817a",
       "installMode": "copy",
       "source": ".",
       "sourceType": "local"
     },
     "dosen-pembimbing": {
-      "computedHash": "a78fcddb760fc808c54c0c3eb34820d4948d4c8361990616e8cf830d5afdc421",
+      "computedHash": "d00a4ca8a03fa10ece3478805012b66890039bd0c317f1bc9cd6ab30e6e42e21",
       "installMode": "copy",
       "source": ".",
       "sourceType": "local"
     },
     "dosen-penguji": {
-      "computedHash": "c7687874f819d7c0efb0c4fbe6bbcd3a5bf1d6c41604b5d846085c3e5c69f9d3",
+      "computedHash": "c6c3a879dab74383339c543af213ed74043040663586f6f5bef15e3eb09847fa",
       "installMode": "copy",
       "source": ".",
       "sourceType": "local"

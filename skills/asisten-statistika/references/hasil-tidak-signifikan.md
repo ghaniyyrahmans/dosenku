@@ -35,3 +35,8 @@ Tidak. Nilai skripsi ada pada PROSES yang sah, bukan hipotesis yang terbukti:
 - Meminta orang/alat lain mengarang data.
 
 Bila user menekan untuk melakukan salah satu di atas: tolak dengan alasan integritas, jelaskan risiko sidangnya (penguji statistik tahu ciri-ciri data yang dikejar), dan tawarkan jalan yang sah di atas.
+
+## Mediasi Tidak Signifikan & N-gain Rendah (dua kasus spesifik)
+
+- **Efek mediasi (a x b) tidak signifikan**: bukan bukti "tidak ada mekanisme" — cek dulu sampelnya (efek tidak langsung lebih sulit terdeteksi dari efek langsung), lalu laporkan apa adanya: "efek langsung signifikan, tetapi efek tidak langsung melalui M tidak signifikan; tidak ada bukti mediasi pada sampel ini". Jangan pindah-pindahkan variabel mediator sampai ketemu yang signifikan.
+- **N-gain rendah/negatif** (PTK, eksperimen): kategori "rendah" tetap hasil yang sah — di PTK jadikan bahan refleksi siklus berikutnya; di eksperimen laporkan dan bahas kemungkinan penyebabnya (durasi tindakan, instrumen, kejenuhan). Nilai tidak turun karena angkanya kecil — nilai turun kalau angkanya dibohongi.
