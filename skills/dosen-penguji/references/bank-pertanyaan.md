@@ -51,6 +51,17 @@ Kumpulan pola pertanyaan penguji untuk menyusun daftar pertanyaan yang mungkin k
 - "Kenapa tidak mengadopsi produk yang sudah ada dan menyesuaikannya saja?"
 - "Kalau produk ini dipakai di konteks yang berbeda, apa yang perlu diubah dulu?"
 
+## Khusus Kepustakaan-Normatif (hukum, sastra, analisis teks)
+
+- "Kenapa memilih peraturan/putusan/karya ini sebagai bahan penelitian? Kriterianya apa?"
+- "Sumber primer mana yang paling menentukan simpulan Anda — tunjukkan pasalnya/kutipannya."
+- "Kenapa pendekatan [semiotika/komparatif/perundang-undangan] dan bukan [alternatifnya]? Apa beda hasilnya?"
+- "Apa beda temuan Anda dengan [penelitian/doktrin terdahulu yang Anda kutip]?"
+- "Ini interpretasi Anda atau kesimpulan yang bisa dibaca langsung dari teksnya? Bagaimana mengujinya?"
+- "Kalau ada doktrin/peneliti lain yang berbeda pendapat, bagaimana Anda menimbangnya?"
+- "Apakah simpulan Anda berlaku untuk semua kasus/karya, atau hanya bahan yang Anda analisis?"
+- "Prosedur analisis Anda bagaimana — bisa diulang orang lain dengan langkah yang sama?"
+
 ## Menyusun Daftar untuk User
 
 Saat diminta bank pertanyaan (mode C, bukan simulasi), susun 15-20 pertanyaan:

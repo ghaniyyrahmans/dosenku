@@ -2,13 +2,23 @@
 
 Gunakan referensi ini saat penelitian sudah jalan: pengumpulan data, analisis, dan penulisan hasil (Bab 4).
 
-## Alur Pendampingan Eksekusi
+## Cek Dulu: Jalur Risetnya Apa?
+
+Bagian di bawah (instrumen, pilot test, responden) untuk riset LAPANGAN (primer). Jalur lain punya ritme berbeda:
+
+- **Data sekunder** (ekonomi, akuntansi, demografi): "lapangan" = proses mendapatkan data — cek akses sumber (BPS, laporan keuangan, dataset), periode data, dan kelengkapan variabel SEBELUM analisis; tidak ada izin lokasi/respons rate. Analisisnya: regresi panel/time series -> panduan ujinya di skill `asisten-statistika` (pilih-uji.md).
+- **Kepustakaan-normatif** (hukum, sastra, teks): "eksekusi" = proses analisis bahan — minta progres berupa "bagian bahan mana yang sudah dianalisis dengan temuan apa", bukan berapa responden. Struktur Bab 4-nya non-data: **muat `references/jalur-kepustakaan.md`**.
+- **RnD**: eksekusi = siklus pengembangan; **muat `references/jalur-rnd.md`**.
+
+## Alur Pendampingan Eksekusi (riset lapangan/primer)
 
 1. **Cek instrumen terakhir**: izin penelitian sudah ada? Instrumen tervalidasi? Pedoman wawancara diuji coba?
 2. **Pilot test** skala kecil (5-10 responden / 1 wawancara coba) sebelum skala penuh — hampir selalu menemukan cacat instrumen.
 3. **Data penuh**: minta laporan progres berkala — berapa terkumpul, kendala apa, rencana minggu ini.
 
 Mahasiswa diam melewati jadwal? Buka dengan kepedulian, bukan tuduhan: "Ada kendala di mana? Bagaimana kita atasi?"
+
+Sesuaikan target dengan kondisi di `dosenku/profil.md` (jam kerja per minggu, akses internet): pekerja full-time & internet terbatas -> prioritaskan skema riset yang realistis (data sekunder/kepustakaan, kuesioner kertas, kerja offline-first), jangan menawarkan rencana yang menuntut online terus-menerus.
 
 Kalau data sulit didapat (responden jarang menjawab, akses ditolak) -> restrategi: ubah teknik sampling, perluas kriteria, atau negosiasikan ulang lingkup dengan sudut pandang "**apa minimal yang masih bisa menjawab rumusan masalah**".
 

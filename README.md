@@ -21,6 +21,12 @@ Verifikasi: buka sesi agent baru, lalu uji dengan *"aku mau dibimbing skripsi"*.
 > Aku bingung mau ngeskripsi apa. Prodi Sistem Informasi, suka ngoding,
   tapi gak ada ide sama sekali.
 
+# Pembimbing — prodi non-TI
+> Skripsiku analisis putusan MK soal uji undang-undang, prodi Ilmu Hukum.
+> Aku analisis kumpulan puisi Sapardi, pendekatan semiotik. Mulai Bab 3 gimana?
+> Kerja full-time nih, sisa waktaku cuma 8 jam per minggu — skripsi topik apa
+  yang realistis?
+
 # Pembimbing — di tengah jalan
 > Tolong review Bab 3-ku, ini filenya: bab3.md
 > Besok ketemu dosen pembimbing, aku bingung mau bahas apa.
@@ -61,9 +67,9 @@ Dosen pembimbing yang mendampingi bertahap dengan catatan progres yang tersimpan
 | Belum punya ide judul | Gali 4 sumber ide -> susun 3-5 kandidat -> verdict jujur per kandidat (layak / revisi / tidak layak + alasan) -> bekal hadap dosen asli |
 | Topik terlintas tapi ragu | Uji 5 kriteria kelayakan, corong pengetajaman topik |
 | Bab 1 / proposal | Corong latar belakang (fenomena -> gap), formula rumusan masalah, checklist review |
-| Bab 2 (tinjauan pustaka) | Strategi cari jurnal (Scholar, SINTA, Garuda), filter jurnal predator, matriks penelitian terdahulu, sintesis antologi -> bab yang benar |
-| Bab 3 (metodologi) | Rantai konsistensi rumusan -> analisis, checklist per jenis riset, mixed-methods, etika penelitian (informed consent, izin, anonimisasi), jalur khusus RnD (analisis kebutuhan -> desain -> implementasi -> uji) |
-| Turun lapangan | Pilot test, restrategi bila data sulit, garis besar analisis |
+| Bab 2 (tinjauan pustaka) | Strategi cari jurnal (Scholar, SINTA, Garuda), filter jurnal predator, matriks penelitian terdahulu, sintesis antologi -> bab yang benar, aturan anti-halusinasi sitasi |
+| Bab 3 (metodologi) | Rantai konsistensi rumusan -> analisis, checklist per jenis riset, mixed-methods, etika penelitian (informed consent, izin, komite etik kesehatan), instrumen baku vs susunan sendiri, jalur khusus RnD (analisis kebutuhan -> desain -> implementasi -> uji), jalur kepustakaan-normatif (hukum, sastra, teks) |
+| Turun lapangan | Pilot test, restrategi bila data sulit, jalur data sekunder (BPS, laporan keuangan, dataset), garis besar analisis |
 | Revisi dosen | Urai catatan samar jadi tugas konkret, triage severity, verifikasi pemahaman sebelum mengerjakan (anti revisi berulang) |
 | Menulis | Tatabahasa PUEBI, kalimat efektif — **template kampus selalu menang** |
 | Bab 5 & pra-ujian | Simpulan-saran yang benar, checklist pra-ujian, 3 paket persiapan sidang |
@@ -97,6 +103,7 @@ dosenku/
     |       +-- temu-judul.md              # Dari nol: menemukan kandidat judul
     |       +-- profil-template.md        # Profil persisten mahasiswa
     |       +-- jalur-rnd.md              # Jalur khusus RnD: Bab 3-4 + uji produk
+    |       +-- jalur-kepustakaan.md      # Jalur hukum/sastra/teks tanpa data lapangan
     |       +-- tahap-topik.md             # Penyaringan & uji kelayakan topik
     |       +-- tahap-proposal.md          # Proposal & Bab 1
     |       +-- tahap-metodologi.md        # Tinjauan pustaka & metode

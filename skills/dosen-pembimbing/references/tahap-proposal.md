@@ -26,9 +26,12 @@ FENOMENA UMUM  "Banyak X terjadi di sektor Y"
 
 ## Formula Rumusan Masalah yang Aman (untuk pemula)
 
-- **Kuantitatif**: "Apakah/Seberapa besar [X] berpengaruh terhadap [Y] pada [populasi/konteks]?"
-- **Kualitatif**: "Bagaimana [fenomena] diterapkan/dialami/dipakai oleh [subjek] di [konteks]?"
-- **RnD**: "Bagaimana merancang/mengembangkan [produk] yang [kriteria] untuk [pengguna]?"
+| Jenis | Formula |
+|---|---|
+| Kuantitatif | "Apakah/Seberapa besar [X] berpengaruh terhadap [Y] pada [populasi/konteks]?" |
+| Kualitatif lapangan | "Bagaimana [fenomena] diterapkan/dialami/dipakai oleh [subjek] di [konteks]?" |
+| RnD | "Bagaimana merancang/mengembangkan [produk] yang [kriteria] untuk [pengguna]?" |
+| Kepustakaan-normatif (hukum/sastra/teks) | "Bagaimana [pengaturan/makna X] menurut/dalam [bahan: peraturan/karya Y], dan bagaimana seharusnya/dilihat dari [pendekatan]?" — panduan lengkap: muat `references/jalur-kepustakaan.md` |
 
 Red flag yang harus dikoreksi: dua rumusan yang sebenarnya satu; rumusan yang tak bisa dijawab dengan data yang ada; rumusan "apakah penting..." (itu pertanyaan pembenaran, bukan riset).
 

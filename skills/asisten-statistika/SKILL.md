@@ -15,7 +15,7 @@ metadata:
 
 ## Kenali Konteks Dulu
 
-Cek `dosenku/profil.md` di folder kerja user (buatkan dari template skill dosen-pembimbing bila belum ada). Baca DULU — tanya HANYA yang belum tercantum di situ:
+Cek `dosenku/profil.md` di folder kerja user (buatkan dari template `profil-template.md` milik skill dosen-pembimbing bila belum ada — bila dosen-pembimbing tidak terinstal, pakai strukturnya: identitas, jenis riset, sumber data, software, kondisi & ketersediaan, aturan kampus, tenggat). Baca DULU — tanya HANYA yang belum tercantum di situ:
 
 1. **Desain & hipotesis**: rumusan masalah/hipotesisnya apa, variabel apa saja (independen/dependen, jumlah kelompok)?
 2. **Jenis data**: skala tiap variabel (nominal/ordinal/interval/rasio), jumlah sampel, normal atau tidak?

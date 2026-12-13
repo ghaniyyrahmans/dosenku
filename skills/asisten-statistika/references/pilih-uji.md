@@ -61,6 +61,38 @@ Ukuran sampel sebaiknya DIHITUNG sebelum pengumpulan data, bukan asal "100 respo
 - **PLS**: 10x aturan (10x jumlah jalur terbanyak menuju satu konstruk) atau power analysis untuk PLS.
 - Bila n yang realistis < kebutuhan: jujur di keterbatasan + turunkan ambang klaim, BUKAN lanjut diam-diam.
 
+## Data Sekunder & Ekonometrika (ekonomi, akuntansi, demografi)
+
+Datanya bukan dari responden tapi dari BPS, laporan keuangan, dataset publik — strukturnya TIME (waktu) dan/atau PANEL (banyak unit, banyak periode). Uji yang dipakai BERBEDA dari cross-section:
+
+### Regresi Panel (data banyak unit x banyak periode)
+
+Urutan klasik yang diuji penguji ekonomi:
+
+1. **Uji Chow** (common vs fixed effect) -> 2. **Uji Hausman** (fixed vs random effect) -> 3. **Uji LM Breusch-Pagan** (random vs common).
+
+| Hasil uji | Kesimpulan model |
+|---|---|
+| Chow sig. + Hausman sig. | Fixed Effect Model (FEM) |
+| Chow sig. + Hausman tak sig. | Random Effect Model (REM) |
+| Chow tak sig. + LM sig. | REM |
+| Semua tak sig. | Common Effect (pooled) |
+
+Software: EViews/Stata/R (plm). Asumsi tambahan di panel: heteroskedastisitas antar-unit (uji Breusch-Pagan-Godfrey), autokorelasi (uji Wooldridge), multikolinearitas — dan pengujian karena data sekunder biasanya memakai robust standard errors bila asumsi gagal.
+
+### Time Series Dasar (satu unit, banyak periode)
+
+1. **Stasioneritas** dulu: uji ADF (Augmented Dickey-Fuller)/PP — data tak stasioner pada level, diff-kan (unit root).
+2. Tanpa cek stasioneritas -> risiko **regresi palsu (spurious regression)**: R square tinggi padahal hubungan tidak nyata.
+3. Uji jangka panjang: cointegration (Engle-Granger untuk 2 variabel) bila semua terintegrasi orde yang sama.
+4. Asumsi: autokorelasi (Durbin-Watson/Breusch-Godfrey), heteroskedastisitas (White), normalitas residual (Jarque-Bera).
+
+### Yang Berubah vs Data Primer
+
+- Validitas/reliabilitas instrumen dan normalitas SKALA RESPONDEN: tidak ada — yang diuji adalah properti DERET DATA (stasioneritas, heteroskedastisitas, autokorelasi).
+- Ukuran sampel = jumlah observasi (unit x periode), bukan responden.
+- Interpretasi koefisien tetap sama; justru penguji ekonomi sering menanyakan "kenapa periode itu, dari mana datanya, cek sumbernya".
+
 ## Sebelum Uji Hipotesis (urutan wajib)
 
 1. **Validitas instrumen**: item valid bila r-hitung > r-tabel (atau loading faktor >= 0,5 di PLS).

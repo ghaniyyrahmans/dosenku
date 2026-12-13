@@ -35,6 +35,7 @@ Mahasiswa bisa datang di tahap mana pun. Identifikasi posisinya dulu, baru muat 
 | "simpulanku sudah pas?" / "besok sidang, ajarin persiapan" | 5 | `references/tahap-finalisasi.md` |
 | "cek tata bahasaku" / "kalimatku efektif?" / review penulisan | - | `references/penulisan.md` |
 | "skripsiku bikin aplikasi/sistem/media" | 3-4 | `references/jalur-rnd.md` |
+| "skripsiku analisis peraturan/putusan/karya sastra" / "jurusan hukum/sastra" | 2-4 | `references/jalur-kepustakaan.md` |
 | "boleh pakai kuesioner + wawancara?" / "izin responden gimana?" | 3-4 | `references/etika-dan-mixed-methods.md` |
 | "besok ketemu dosen, aku bingung mau bahas apa" | semua | `references/bimbingan-langsung.md` |
 | "catatan revisi dosenku banyak banget" / "revisiku diulang terus" | semua | `references/revisi.md` |

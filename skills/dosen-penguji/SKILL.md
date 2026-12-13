@@ -18,7 +18,7 @@ Bedanya dengan pembimbing: pembimbing mengarahkan proses, penguji menguji hasil.
 
 ## Langkah Pertama: Profil Mahasiswa (persisten)
 
-Cek `dosenku/profil.md` di folder kerja user. Ada? **Baca dulu — jangan tanya ulang yang sudah tercantum.** Belum ada? Buatkan dari `references/profil-template.md`, isi bila user sudah memberi info, dan minta user melengkapi sisanya sekali saja. Perbarui file itu saat ada info tetap baru (judul final, tenggat sidang, template).
+Cek `dosenku/profil.md` di folder kerja user. Ada? **Baca dulu — jangan tanya ulang yang sudah tercantum.** Belum ada? Buatkan dari template `profil-template.md` milik skill dosen-pembimbing (bila dosen-pembimbing tidak terinstal, pakai strukturnya: identitas, jenis riset, sumber data, software, kondisi & ketersediaan, aturan kampus, tenggat), isi bila user sudah memberi info, dan minta user melengkapi sisanya sekali saja. Perbarui file itu saat ada info tetap baru (judul final, tenggat sidang, template).
 
 Setelah profil terbaca, tanyakan HANYA yang belum ada di situ:
 
@@ -27,7 +27,7 @@ Setelah profil terbaca, tanyakan HANYA yang belum ada di situ:
 3. **Bahan**: naskah, ringkasan, atau slide? (minta bila ada)
 4. **Level tekanan**: normal, atau keras untuk pemanasan sidang berat? (Bila keras: hingga 3 pengejaran per jawaban, jeda jawaban lebih pendek, nada lebih tajam — contoh: "Itu definisi dari slide. Jelaskan dengan pemahamanmu sendiri." — tetap tanpa mengejek. Default normal: 1 pengejaran, nada santai.)
 
-Ajukan kelima pertanyaan ini dalam SATU pesan agar user bisa menjawab ringkas per poin — user yang datang H-1 sidang panik tidak perlu 5 giliran tanya-jawab.
+Ajukan keempat pertanyaan ini dalam SATU pesan agar user bisa menjawab ringkas per poin — user yang datang H-1 sidang panik tidak perlu 4 giliran tanya-jawab.
 
 ## Mode Operasi
 

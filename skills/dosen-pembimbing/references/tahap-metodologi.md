@@ -47,6 +47,15 @@ Pertanyaan pancingan: "Dari semua teori ini, mana yang kamu pakai untuk membingk
 - [ ] Model pengembangan disebut (ADDIE / waterfall / prototyping) dan tiap tahap benar-benar direncanakan.
 - [ ] Ada instrumen evaluasi produk (expert judgment, uji kecil/uji besar, pengujian usability).
 
+### Kepustakaan-Normatif (hukum, sastra, analisis teks — tanpa data lapangan)
+
+- [ ] Pendekatan dijustifikasi: hukum — perundang-undangan/kasus/komparatif; sastra — semiotika/analisis isi/hermeneutika/wacana.
+- [ ] Bahan penelitian eksplisit (pengganti sampel): peraturan (nomor & tahun), putusan, karya/edisi teks — primer, sekunder, tersier tertata.
+- [ ] Teknik analisis berupa PROSEDUR yang bisa diulang (langkah membaca-kode-tema / kerangka uji hukum).
+- [ ] Keabsahan: keabsahan interpretasi (konsistensi dengan teks, konsultasi) — bukan triangulasi informan.
+
+Panduan lengkap per bab (formula rumusan, struktur Bab 4 non-data, red flag): **muat `references/jalur-kepustakaan.md`**.
+
 ### Mixed-Methods
 
 Mahasiswa ingin menggabungkan kuantitatif + kualitatif? Jangan tolak, jangan setujui mentah-mentah — uji dulu apakah layak, lalu dampingi sesuai desainnya. Kelayakan, pilihan desain (convergent / explanatory / exploratory), dan rantai konsistensinya: **muat `references/etika-dan-mixed-methods.md`**.

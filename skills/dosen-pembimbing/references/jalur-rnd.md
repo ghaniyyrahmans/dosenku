@@ -41,3 +41,28 @@ Cocokkan dengan model yang disebut di Bab 3 — ADDIE (Analyze, Design, Develop,
 
 - Analisis data hasil uji coba pengguna (pre-post, usability) -> skill `asisten-statistika`.
 - Persiapan sidang RnD: siapkan DEMO yang jalan (atau video cadangan) + jawaban untuk "kenapa membangun, bukan memakai yang sudah ada?".
+
+## Memilih Skema Pengujian Produk
+
+"Uji kecil uji besar" terlalu kabur untuk konteks SI — tentukan skemanya secara eksplisit di Bab 3, jalankan di Bab 4:
+
+| Skema | Mengukur apa | Pelakunya siapa | Kapan cocok |
+|---|---|---|---|
+| Black-box testing | fungsi sesuai spesifikasi (input-output) | peneliti/tester | WAJIB untuk perangkat lunak — bukti sistem bekerja |
+| UAT (User Acceptance Test) | kecocokan dengan kebutuhan pengguna | pengguna nyata (end user) | menunjukkan produk diterima target pengguna |
+| Usability testing | kemudahan pakai | pengguna nyata + skenario tugas | produk punya antarmuka interaktif |
+
+Metrik yang lazim dan terstandar:
+
+- **SUS (System Usability Scale)**: 10 item, skor 0-100 — >= 70 kabul baik (interpretasikan dengan bangku SUS, jangan cuma angka).
+- **ISO 25010** untuk kualitas perangkat lunak: pilih karakteristik yang relevan (functional suitability, usability, performance) — jangan klaim uji SEMUA.
+- **UAT**: sering persentase kriteria yang lulus (mis. 8/10 kriteria terpenuhi) — sebut kriterianya.
+
+Laporan di Bab 4: kriteria uji -> pelaksana -> hasil per kriteria (tabel) -> interpretasi -> masukan yang menjadi bahan revisi produk.
+
+**Artefak desain yang lazim dilampirkan** (bila produk perangkat lunak): use case/diagram aktivitas, ERD/skema database, arsitektur/screenshot antarmuka — tempatnya Bab 3 (rancangan) dan Bab 4 (implementasi), bukan lampiran sembunyi.
+
+## Red Flag (lanjutan)
+
+- Klaim "mudah digunakan" tanpa usability testing, atau "layak" tanpa jumlah/persentase yang jelas.
+- Semua aspek dinilai sempurna oleh expert — menimbulkan dugaan formality.
