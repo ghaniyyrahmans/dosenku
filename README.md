@@ -150,7 +150,7 @@ dosenku/
     |       +-- tahap-metodologi.md        # Tinjauan pustaka & metode
     |       +-- tahap-eksekusi.md          # Pengumpulan data & Bab 4
     |       +-- tahap-finalisasi.md        # Bab 5 & persiapan ujian
-    |       +-- literatur.md               # Cari jurnal, matriks riset, sintesis Bab 2
+    |       +-- literatur.md             # Cari jurnal, matriks riset, sintesis
     |       +-- penulisan.md               # Tatabahasa & kalimat efektif
     |       +-- bimbingan-langsung.md      # Sesi bimbingan dosen asli
     |       +-- revisi.md                  # Mengurai catatan revisi dosen
