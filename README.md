@@ -98,7 +98,7 @@ Salin folder skill ke `.claude/skills/` di project kamu, atau `~/.claude/skills/
 ```bash
 git clone https://github.com/<username>/dosenku.git
 mkdir -p ~/.claude/skills
-cp -r dosenku/skills/dosen-pembimbing dosenku/skills/dosen-penguji dosenku/skills/asisten-statistika ~/.claude/skills/
+cp -r dosenku/skills/* ~/.claude/skills/
 ```
 
 Mulai sesi Claude Code baru. Skill terdeteksi otomatis; cukup mulai percakapan seperti contoh di bawah.
@@ -149,20 +149,20 @@ dosenku/
     |       +-- tahap-proposal.md          # Proposal & Bab 1
     |       +-- tahap-metodologi.md        # Tinjauan pustaka & metode
     |       +-- tahap-eksekusi.md          # Pengumpulan data & Bab 4
-    |       +-- tahap-finalisasi.md        # Bab 5, pemeriksaan akhir, persiapan ujian
-    |       +-- literatur.md               # Mencari jurnal, matriks penelitian, sintesis Bab 2
-    |       +-- penulisan.md               # Tatabahasa, kalimat efektif, template kampus
-    |       +-- bimbingan-langsung.md      # Menyiapkan & mengoptimalkan sesi bimbingan
-    |       +-- revisi.md                  # Mengurai & mengeksekusi catatan revisi
-    |       +-- etika-dan-mixed-methods.md # Consent, izin, anonimisasi, desain mixed
+    |       +-- tahap-finalisasi.md        # Bab 5 & persiapan ujian
+    |       +-- literatur.md               # Cari jurnal, matriks riset, sintesis Bab 2
+    |       +-- penulisan.md               # Tatabahasa & kalimat efektif
+    |       +-- bimbingan-langsung.md      # Sesi bimbingan dosen asli
+    |       +-- revisi.md                  # Mengurai catatan revisi dosen
+    |       +-- etika-dan-mixed-methods.md # Etika riset & mixed-methods
     +-- dosen-penguji/
     |   +-- SKILL.md                       # Peran, mode operasi, gaya bertanya
     |   +-- references/
     |       +-- format-sidang.md           # Prosedur simulasi sidang
     |       +-- rubrik-penilaian.md        # Rubrik 7 dimensi + pemetaan verdict
-    |       +-- bank-pertanyaan.md         # Pola pertanyaan penguji per jenis riset
+    |       +-- bank-pertanyaan.md         # Pola pertanyaan per jenis riset
     +-- asisten-statistika/
-        +-- SKILL.md                       # Peran, batas etis, alur bantuan analisis
+        +-- SKILL.md                       # Peran, batas etis, alur bantuan
         +-- references/
             +-- pilih-uji.md               # Peta desain riset -> uji yang sah
             +-- baca-output.md             # Membaca output SPSS/PLS berurutan
